@@ -9,12 +9,13 @@ export const metadata: Metadata = {
   description: 'Explore the periodic table and learn about each chemical element.',
 };
 
-const categoryColors = {
+const categoryColors: Record<string, string> = {
   'noble-gas': 'bg-purple-200 text-purple-800',
   'alkali-metal': 'bg-red-200 text-red-800',
   'alkaline-earth-metal': 'bg-orange-200 text-orange-800',
   'diatomic-nonmetal': 'bg-green-200 text-green-800',
   'polyatomic-nonmetal': 'bg-blue-200 text-blue-800',
+  'actinide': 'bg-pink-200 text-pink-800',
 };
 
 
@@ -28,9 +29,9 @@ export default function ElementsPage() {
 
       <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-4">
         {elements.sort((a, b) => a.atomicNumber - b.atomicNumber).map((element) => (
-          <Link href={`/elements/${element.symbol}`} key={element.symbol}>
+          <Link href={`/elements/${element.symbol.toLowerCase()}`} key={element.symbol}>
             <Card className="h-full hover:scale-105 hover:shadow-lg transition-transform duration-200 flex flex-col justify-center items-center text-center">
-              <CardHeader className={cn("p-4 w-full rounded-t-lg", categoryColors[element.category])}>
+              <CardHeader className={cn("p-4 w-full rounded-t-lg", categoryColors[element.category] || 'bg-gray-200 text-gray-800')}>
                 <div className="text-xs">{element.atomicNumber}</div>
                 <CardTitle className="text-3xl font-bold">{element.symbol}</CardTitle>
                 <CardDescription className="text-xs truncate text-inherit">{element.name}</CardDescription>

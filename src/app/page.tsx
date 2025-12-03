@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Atom, FlaskConical, TestTube, Microscope, MessageCircle } from "lucide-react";
+import { Atom, FlaskConical, TestTube } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { placeholderImages } from "@/lib/placeholder-images";
@@ -11,12 +11,6 @@ const features = [
     title: "Element Encyclopedia",
     description: "Dive deep into the properties of every element in the periodic table.",
     href: "/elements",
-  },
-  {
-    icon: <MessageCircle className="h-8 w-8 text-primary" />,
-    title: "Element Expert Chat",
-    description: "Ask our AI chatbot anything you want to know about the elements.",
-    href: "/chatbot",
   },
   {
     icon: <FlaskConical className="h-8 w-8 text-primary" />,
@@ -78,7 +72,7 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4 mt-12">
+            <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-3 mt-12">
               {features.map((feature) => (
                 <Card key={feature.title} className="hover:shadow-lg transition-shadow duration-300">
                   <CardHeader className="flex flex-col items-center text-center gap-4">

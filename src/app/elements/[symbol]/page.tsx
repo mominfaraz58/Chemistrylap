@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Binary, Globe } from 'lucide-react';
 import type { Metadata } from 'next';
 
 type Props = {
@@ -65,6 +65,45 @@ export default function ElementDetailPage({ params }: Props) {
               <p>{element.history}</p>
             </CardContent>
           </Card>
+           <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><Globe /> Occurrence & Extraction</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div>
+                <h4 className="font-semibold">Where It's Found:</h4>
+                <p>{element.occurrence}</p>
+              </div>
+              <div>
+                <h4 className="font-semibold">How It's Captured:</h4>
+                <p>{element.extraction}</p>
+              </div>
+            </CardContent>
+          </Card>
+           <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><FlaskConical /> Common Reactions</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p>{element.reactions}</p>
+            </CardContent>
+          </Card>
+           <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><Atom /> Nuclear Properties</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p>{element.nuclear}</p>
+            </CardContent>
+          </Card>
+           <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><Factory /> Commercial Use</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p>{element.commercialUse}</p>
+            </CardContent>
+          </Card>
         </div>
         <div className="space-y-6">
           {elementImage && (
@@ -82,13 +121,13 @@ export default function ElementDetailPage({ params }: Props) {
           )}
           <Card>
             <CardHeader>
-              <CardTitle>Properties</CardTitle>
+              <CardTitle className="flex items-center gap-2"><Beaker /> Properties</CardTitle>
             </CardHeader>
             <CardContent>
               <ul className="space-y-2 text-sm">
                 <li className="flex justify-between"><strong>Atomic Number:</strong> <span>{element.atomicNumber}</span></li>
                 <li className="flex justify-between"><strong>Atomic Mass:</strong> <span>{element.atomicMass} u</span></li>
-                <li className="flex justify-between"><strong>Electron Config:</strong> <code>{element.electronConfiguration}</code></li>
+                <li className="flex justify-between items-center"><strong>Electron Config:</strong> <code className="text-right">{element.electronConfiguration}</code></li>
                 <li className="flex justify-between"><strong>Period / Group:</strong> <span>{element.period} / {element.group}</span></li>
               </ul>
             </CardContent>
@@ -101,6 +140,6 @@ export default function ElementDetailPage({ params }: Props) {
 
 export async function generateStaticParams() {
   return elements.map((element) => ({
-    symbol: element.symbol,
+    symbol: element.symbol.toLowerCase(),
   }));
 }

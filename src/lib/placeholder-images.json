@@ -31,6 +31,18 @@
       "imageHint": "oxygen bubbles"
     },
     {
+      "id": "element-uranium",
+      "description": "Image of a uranium mineral.",
+      "imageUrl": "https://images.unsplash.com/photo-1611331410911-fe13f21a9f8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmFuaXVtJTIwb3JlfGVufDB8fHx8MTc2NDgwMzIwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "uranium ore"
+    },
+    {
+      "id": "element-plutonium",
+      "description": "Conceptual image of plutonium.",
+      "imageUrl": "https://images.unsplash.com/photo-1565301119279-79e36e2267c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGx1dG9uaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDMyMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plutonium atom"
+    },
+    {
       "id": "experiment-volcano",
       "description": "A classic baking soda and vinegar volcano experiment.",
       "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2llbmNlJTIwZXhwZXJpbWVudHxlbnwwfHx8fDE3NjQ3OTMyMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
