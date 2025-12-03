@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Atom, FlaskConical, TestTube, Microscope } from "lucide-react";
+import { Atom, FlaskConical, TestTube, Microscope, MessageCircle } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { placeholderImages } from "@/lib/placeholder-images";
@@ -13,6 +13,12 @@ const features = [
     href: "/elements",
   },
   {
+    icon: <MessageCircle className="h-8 w-8 text-primary" />,
+    title: "Element Expert Chat",
+    description: "Ask our AI chatbot anything you want to know about the elements.",
+    href: "/chatbot",
+  },
+  {
     icon: <FlaskConical className="h-8 w-8 text-primary" />,
     title: "Reaction Visualizer",
     description: "See how elements interact with our AI-powered reaction simulations.",
@@ -23,12 +29,6 @@ const features = [
     title: "Experiment Database",
     description: "Explore safe, educational chemistry experiments with step-by-step guides.",
     href: "/experiments",
-  },
-  {
-    icon: <Microscope className="h-8 w-8 text-primary" />,
-    title: "Special Topics",
-    description: "Understand complex subjects like nuclear physics and historic scientific concepts.",
-    href: "/topics/nuclear-devices",
   },
 ];
 

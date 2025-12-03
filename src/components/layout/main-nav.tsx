@@ -7,7 +7,7 @@ import {
   SidebarGroup,
   SidebarGroupLabel,
 } from '@/components/ui/sidebar';
-import { Atom, FlaskConical, TestTube, Microscope, Layers, Home } from 'lucide-react';
+import { Atom, FlaskConical, TestTube, Microscope, Layers, Home, MessageCircle } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 
 export function MainNav() {
@@ -29,6 +29,12 @@ export function MainNav() {
         <SidebarMenuButton href="/elements" isActive={isActive('/elements')} tooltip="Elements">
           <Atom />
           <span>Elements</span>
+        </SidebarMenuButton>
+      </SidebarMenuItem>
+        <SidebarMenuItem>
+        <SidebarMenuButton href="/chatbot" isActive={isActive('/chatbot')} tooltip="Chatbot">
+          <MessageCircle />
+          <span>Chatbot</span>
         </SidebarMenuButton>
       </SidebarMenuItem>
       <SidebarMenuItem>
