@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract swirling colors representing chemical reactions.",
+      "imageUrl": "https://images.unsplash.com/photo-1755107504698-380320b632bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBjaGVtaXN0cnl8ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract chemistry"
+    },
+    {
+      "id": "element-hydrogen",
+      "description": "Conceptual image of Hydrogen atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1709729934253-41a587c1e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9tJTIwZW5lcmd5fGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "atom energy"
+    },
+    {
+      "id": "element-calcium",
+      "description": "Image of a calcium-based mineral or structure.",
+      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calcium mineral"
+    },
+    {
+      "id": "element-carbon",
+      "description": "Image representing carbon forms like diamond or graphite.",
+      "imageUrl": "https://images.unsplash.com/photo-1764268976353-e4d1b51619de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond structure"
+    },
+    {
+      "id": "element-oxygen",
+      "description": "Image representing oxygen, like bubbles in water.",
+      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oxygen bubbles"
+    },
+    {
+      "id": "experiment-volcano",
+      "description": "A classic baking soda and vinegar volcano experiment.",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2llbmNlJTIwZXhwZXJpbWVudHxlbnwwfHx8fDE3NjQ3OTMyMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science experiment"
+    },
+    {
+      "id": "experiment-crystal",
+      "description": "Growing sugar crystals in a glass.",
+      "imageUrl": "https://images.unsplash.com/photo-1758738880333-287af488b5c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdWdhciUyMGNyeXN0YWxzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sugar crystals"
+    },
+    {
+      "id": "nuclear-fission",
+      "description": "Diagram representing nuclear fission chain reaction.",
+      "imageUrl": "https://images.unsplash.com/photo-1750700099816-45b70267ea29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bnVjbGVhciUyMGZpc3Npb258ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nuclear fission"
+    },
+    {
+      "id": "tesla-coil",
+      "description": "A tesla coil discharging electricity.",
+      "imageUrl": "https://images.unsplash.com/photo-1608904063217-4e24362cda27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZXNsYSUyMGNvaWx8ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tesla coil"
+    }
+  ]
 }
