@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
-import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Globe, Binary, BookOpen } from 'lucide-react';
+import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Globe, Binary, BookOpen, Microscope, Recycle, Package } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import type { Metadata } from 'next';
 
@@ -35,7 +35,12 @@ export default function ElementDetailPage({ params }: Props) {
     notFound();
   }
 
+  const protons = element.atomicNumber;
+  const electrons = element.atomicNumber;
+  const neutrons = typeof element.atomicMass === 'number' ? Math.round(element.atomicMass - element.atomicNumber) : 'N/A';
+
   const elementImage = placeholderImages.find((img) => img.id === element.imageId);
+  // Hydrogen Images
   const hydrogenStarsImage = placeholderImages.find((img) => img.id === 'hydrogen-stars');
   const hydrogenWaterImage = placeholderImages.find((img) => img.id === 'hydrogen-water');
   const hydrogenElectrolysisImage = placeholderImages.find((img) => img.id === 'hydrogen-electrolysis');
@@ -43,6 +48,11 @@ export default function ElementDetailPage({ params }: Props) {
   const hydrogenRocketImage = placeholderImages.find((img) => img.id === 'hydrogen-rocket');
   const hydrogenMethaneReformingImage = placeholderImages.find((img) => img.id === 'hydrogen-methane-reforming');
   const haberProcessImage = placeholderImages.find((img) => img.id === 'haber-process');
+
+  // Lithium Images
+  const lithiumBatteryImage = placeholderImages.find((img) => img.id === 'element-lithium');
+  const lithiumBrinePoolImage = placeholderImages.find((img) => img.id === 'lithium-brine-pool');
+  const lithiumEVImage = placeholderImages.find((img) => img.id === 'lithium-ev');
 
 
   return (
@@ -70,8 +80,9 @@ export default function ElementDetailPage({ params }: Props) {
           <Tabs defaultValue="details" className="w-full">
             <TabsList>
               <TabsTrigger value="details">Details</TabsTrigger>
+              <TabsTrigger value="properties">Properties</TabsTrigger>
               <TabsTrigger value="reactions">Reactions & Uses</TabsTrigger>
-              <TabsTrigger value="nuclear">Nuclear Properties</TabsTrigger>
+              <TabsTrigger value="nuclear">Nuclear</TabsTrigger>
             </TabsList>
             <TabsContent value="details" className="mt-4 space-y-6">
                <Card>
@@ -107,11 +118,17 @@ export default function ElementDetailPage({ params }: Props) {
                       </div>
                     </div>
                   )}
+                  {element.symbol === 'Li' && lithiumBrinePoolImage && (
+                    <div className="mt-4">
+                      <Image src={lithiumBrinePoolImage.imageUrl} alt={lithiumBrinePoolImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={lithiumBrinePoolImage.imageHint} />
+                      <p className="text-xs text-center text-muted-foreground mt-1">Vast evaporation ponds in South America concentrate lithium from underground brine.</p>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
               <Card>
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Binary /> Extraction</CardTitle>
+                  <CardTitle className="flex items-center gap-2"><Recycle /> Extraction</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <p>{element.extraction}</p>
@@ -136,6 +153,24 @@ export default function ElementDetailPage({ params }: Props) {
                 </CardContent>
               </Card>
             </TabsContent>
+             <TabsContent value="properties" className="mt-4">
+               <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><Atom /> Atomic Properties</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <ul className="space-y-2 text-sm">
+                    <li className="flex justify-between"><strong>Atomic Number (Protons):</strong> <span>{protons}</span></li>
+                    <li className="flex justify-between"><strong>Electrons:</strong> <span>{electrons}</span></li>
+                    <li className="flex justify-between"><strong>Neutrons (most common isotope):</strong> <span>{neutrons}</span></li>
+                    <li className="flex justify-between"><strong>Atomic Mass:</strong> <span>{element.atomicMass} u</span></li>
+                    <li className="flex justify-between items-center"><strong>Electron Config:</strong> <code className="text-right">{element.electronConfiguration}</code></li>
+                    <li className="flex justify-between"><strong>Electron Shells:</strong> <span>{element.electronShells.join(', ')}</span></li>
+                     <li className="flex justify-between"><strong>Period / Group:</strong> <span>{element.period} / {element.group}</span></li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </TabsContent>
             <TabsContent value="reactions" className="mt-4 space-y-6">
               <Card>
                 <CardHeader>
@@ -152,7 +187,7 @@ export default function ElementDetailPage({ params }: Props) {
               </Card>
               <Card>
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Factory /> Commercial Use</CardTitle>
+                  <CardTitle className="flex items-center gap-2"><Package /> Commercial Use</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <p>{element.commercialUse}</p>
@@ -181,13 +216,29 @@ export default function ElementDetailPage({ params }: Props) {
                       </div>
                     </div>
                   )}
+                  {element.symbol === 'Li' && (
+                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                        {lithiumBatteryImage && (
+                          <div>
+                             <Image src={lithiumBatteryImage.imageUrl} alt={lithiumBatteryImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumBatteryImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">Lithium is essential for modern rechargeable batteries that power everything from phones to laptops.</p>
+                          </div>
+                        )}
+                         {lithiumEVImage && (
+                          <div>
+                            <Image src={lithiumEVImage.imageUrl} alt={lithiumEVImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumEVImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">The electric vehicle revolution is heavily dependent on large lithium-ion battery packs.</p>
+                          </div>
+                         )}
+                      </div>
+                  )}
                 </CardContent>
               </Card>
             </TabsContent>
              <TabsContent value="nuclear" className="mt-4">
                <Card>
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Atom /> Nuclear Properties</CardTitle>
+                  <CardTitle className="flex items-center gap-2"><Microscope /> Nuclear Properties</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p>{element.nuclear}</p>
@@ -213,14 +264,14 @@ export default function ElementDetailPage({ params }: Props) {
           )}
           <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2"><Beaker /> Properties</CardTitle>
+              <CardTitle className="flex items-center gap-2"><Beaker /> Quick Properties</CardTitle>
             </CardHeader>
             <CardContent>
               <ul className="space-y-2 text-sm">
                 <li className="flex justify-between"><strong>Atomic Number:</strong> <span>{element.atomicNumber}</span></li>
                 <li className="flex justify-between"><strong>Atomic Mass:</strong> <span>{element.atomicMass} u</span></li>
-                <li className="flex justify-between items-center"><strong>Electron Config:</strong> <code className="text-right">{element.electronConfiguration}</code></li>
                 <li className="flex justify-between"><strong>Period / Group:</strong> <span>{element.period} / {element.group}</span></li>
+                <li className="flex justify-between items-center"><strong>Category:</strong> <Badge variant="outline" className="capitalize">{element.category.replace('-', ' ')}</Badge></li>
               </ul>
             </CardContent>
           </Card>

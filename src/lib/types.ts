@@ -2,12 +2,13 @@ export type ElementInfo = {
   name: string;
   symbol: string;
   atomicNumber: number;
-  atomicMass: number;
+  atomicMass: number | string;
   electronConfiguration: string;
+  electronShells: number[];
   history: string;
   summary: string;
   imageId: string;
-  category: 'noble-gas' | 'alkali-metal' | 'alkaline-earth-metal' | 'diatomic-nonmetal' | 'polyatomic-nonmetal' | 'actinide' | 'lanthanide' | 'transition-metal' | 'post-transition-metal' | 'metalloid';
+  category: 'noble-gas' | 'alkali-metal' | 'alkaline-earth-metal' | 'diatomic-nonmetal' | 'polyatomic-nonmetal' | 'actinide' | 'lanthanide' | 'transition-metal' | 'post-transition-metal' | 'metalloid' | 'unknown';
   period: number;
   group: number;
   occurrence: string;
