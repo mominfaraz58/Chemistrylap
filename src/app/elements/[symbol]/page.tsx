@@ -41,6 +41,9 @@ export default function ElementDetailPage({ params }: Props) {
   const hydrogenElectrolysisImage = placeholderImages.find((img) => img.id === 'hydrogen-electrolysis');
   const hydrogenFuelCellImage = placeholderImages.find((img) => img.id === 'hydrogen-fuel-cell');
   const hydrogenRocketImage = placeholderImages.find((img) => img.id === 'hydrogen-rocket');
+  const hydrogenMethaneReformingImage = placeholderImages.find((img) => img.id === 'hydrogen-methane-reforming');
+  const haberProcessImage = placeholderImages.find((img) => img.id === 'haber-process');
+
 
   return (
     <div className="container mx-auto">
@@ -85,20 +88,23 @@ export default function ElementDetailPage({ params }: Props) {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <p>{element.occurrence}</p>
-                  {element.symbol === 'H' && (
-                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                      {hydrogenStarsImage && (
-                        <div>
-                           <Image src={hydrogenStarsImage.imageUrl} alt={hydrogenStarsImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenStarsImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">Vast nebulas are rich in Hydrogen, the birthplace of stars.</p>
-                        </div>
-                      )}
-                       {hydrogenWaterImage && (
-                        <div>
-                          <Image src={hydrogenWaterImage.imageUrl} alt={hydrogenWaterImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenWaterImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">On Earth, Hydrogen is a key component of water (H₂O).</p>
-                        </div>
-                       )}
+                   {element.symbol === 'H' && (
+                     <div className="space-y-4">
+                      <p>As the most abundant element, Hydrogen is the main fuel for stars, including our Sun, through nuclear fusion. Giant clouds of hydrogen gas are stellar nurseries where new stars are born.</p>
+                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                        {hydrogenStarsImage && (
+                          <div>
+                             <Image src={hydrogenStarsImage.imageUrl} alt={hydrogenStarsImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenStarsImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">Vast nebulas are rich in Hydrogen, the birthplace of stars.</p>
+                          </div>
+                        )}
+                         {hydrogenWaterImage && (
+                          <div>
+                            <Image src={hydrogenWaterImage.imageUrl} alt={hydrogenWaterImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenWaterImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">On Earth, Hydrogen isn't found as a gas in the atmosphere. Instead, it's locked up in trillions of tons of water (H₂O).</p>
+                          </div>
+                         )}
+                      </div>
                     </div>
                   )}
                 </CardContent>
@@ -107,13 +113,25 @@ export default function ElementDetailPage({ params }: Props) {
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2"><Binary /> Extraction</CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="space-y-4">
                   <p>{element.extraction}</p>
-                   {element.symbol === 'H' && hydrogenElectrolysisImage && (
-                        <div className="mt-4">
-                          <Image src={hydrogenElectrolysisImage.imageUrl} alt={hydrogenElectrolysisImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenElectrolysisImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenElectrolysisImage.description}</p>
-                        </div>
+                   {element.symbol === 'H' && (
+                     <div className="space-y-4">
+                        <p>The most common industrial method is <strong>steam-methane reforming</strong>, where natural gas (methane, CH₄) reacts with high-temperature steam to produce hydrogen, carbon monoxide, and carbon dioxide.</p>
+                         {hydrogenMethaneReformingImage && (
+                              <div className="mt-4">
+                                <Image src={hydrogenMethaneReformingImage.imageUrl} alt={hydrogenMethaneReformingImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenMethaneReformingImage.imageHint} />
+                                <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenMethaneReformingImage.description}</p>
+                              </div>
+                          )}
+                        <p>A cleaner but more energy-intensive method is <strong>electrolysis</strong>, where electricity is used to split water into its constituent elements: hydrogen and oxygen. This is a key technology for "green hydrogen" if the electricity comes from renewable sources.</p>
+                        {hydrogenElectrolysisImage && (
+                              <div className="mt-4">
+                                <Image src={hydrogenElectrolysisImage.imageUrl} alt={hydrogenElectrolysisImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenElectrolysisImage.imageHint} />
+                                 <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenElectrolysisImage.description}</p>
+                              </div>
+                          )}
+                    </div>
                     )}
                 </CardContent>
               </Card>
@@ -123,30 +141,44 @@ export default function ElementDetailPage({ params }: Props) {
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2"><FlaskConical /> Common Reactions</CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="space-y-4">
                   <p>{element.reactions}</p>
+                   {element.symbol === 'H' && (
+                     <div className="space-y-4">
+                      <p>The most famous reaction is its combustion with oxygen: <strong>2H₂ + O₂ → 2H₂O</strong>. This highly exothermic reaction releases a large amount of energy, which is why it's used as a rocket fuel. It produces only water, making it a clean reaction.</p>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2"><Factory /> Commercial Use</CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="space-y-4">
                   <p>{element.commercialUse}</p>
                    {element.symbol === 'H' && (
-                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                      {hydrogenFuelCellImage && (
+                     <div className="space-y-4">
+                      <p>A primary use of hydrogen is in the <strong>Haber-Bosch process</strong>, where it's combined with nitrogen under high pressure and temperature to produce ammonia (NH₃). Ammonia is critical for making agricultural fertilizers.</p>
+                      {haberProcessImage && (
                         <div>
-                           <Image src={hydrogenFuelCellImage.imageUrl} alt={hydrogenFuelCellImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenFuelCellImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">Hydrogen fuel cells combine hydrogen and oxygen to produce electricity, with water as the only byproduct.</p>
+                           <Image src={haberProcessImage.imageUrl} alt={haberProcessImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={haberProcessImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">{haberProcessImage.description}</p>
                         </div>
                       )}
-                       {hydrogenRocketImage && (
-                        <div>
-                          <Image src={hydrogenRocketImage.imageUrl} alt={hydrogenRocketImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenRocketImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">Liquid hydrogen is a powerful rocket fuel, reacting with oxygen to provide immense thrust.</p>
-                        </div>
-                       )}
+                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                        {hydrogenFuelCellImage && (
+                          <div>
+                             <Image src={hydrogenFuelCellImage.imageUrl} alt={hydrogenFuelCellImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenFuelCellImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">Hydrogen fuel cells combine hydrogen and oxygen to produce electricity, with water as the only byproduct.</p>
+                          </div>
+                        )}
+                         {hydrogenRocketImage && (
+                          <div>
+                            <Image src={hydrogenRocketImage.imageUrl} alt={hydrogenRocketImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenRocketImage.imageHint} />
+                             <p className="text-xs text-center text-muted-foreground mt-1">Liquid hydrogen is a powerful rocket fuel, reacting with oxygen to provide immense thrust.</p>
+                          </div>
+                         )}
+                      </div>
                     </div>
                   )}
                 </CardContent>
@@ -203,3 +235,4 @@ export async function generateStaticParams() {
     symbol: element.symbol.toLowerCase(),
   }));
 }
+    
