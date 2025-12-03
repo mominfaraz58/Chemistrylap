@@ -13,10 +13,28 @@
       "imageHint": "atom energy"
     },
     {
-      "id": "element-calcium",
-      "description": "Image of a calcium-based mineral or structure.",
-      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "calcium mineral"
+      "id": "element-helium",
+      "description": "Image of colorful party balloons filled with helium.",
+      "imageUrl": "https://images.unsplash.com/photo-1646558583289-41e3c22a3e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWxsb29ucyUyMGhlbGl1bXxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "balloons helium"
+    },
+    {
+      "id": "element-lithium",
+      "description": "Image of a lithium-ion battery.",
+      "imageUrl": "https://images.unsplash.com/photo-1600428235269-c326df6361fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwYmF0dGVyeXxlbnwwfHx8fDE3NjQ3OTA4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lithium battery"
+    },
+    {
+      "id": "element-beryllium",
+      "description": "Image of an emerald gemstone, which is a form of beryl.",
+      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyYWxkJTIwZ2Vtc3RvbmV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emerald gemstone"
+    },
+    {
+      "id": "element-boron",
+      "description": "Image of borosilicate glassware in a lab.",
+      "imageUrl": "https://images.unsplash.com/photo-1628864005140-7770b9b8e7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBnbGFzc3dhcmV8ZW58MHx8fHwxNzY0NjkzMzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lab glassware"
     },
     {
       "id": "element-carbon",
@@ -25,10 +43,184 @@
       "imageHint": "diamond structure"
     },
     {
+      "id": "element-nitrogen",
+      "description": "Image of liquid nitrogen creating fog.",
+      "imageUrl": "https://images.unsplash.com/photo-1712512343683-fbed95c89927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXF1aWQlMjBuaXRyb2dlbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "liquid nitrogen"
+    },
+    {
       "id": "element-oxygen",
       "description": "Image representing oxygen, like bubbles in water.",
       "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "oxygen bubbles"
+    },
+    {
+      "id": "element-fluorine",
+      "description": "Image of toothpaste, which contains fluoride.",
+      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "toothpaste brush"
+    },
+    {
+      "id": "element-neon",
+      "description": "Image of a colorful neon sign.",
+      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon sign"
+    },
+    {
+      "id": "element-sodium",
+      "description": "Image of rock salt (halite).",
+      "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rock salt"
+    },
+    {
+      "id": "element-magnesium",
+      "description": "Image of a magnesium fire starter sparking.",
+      "imageUrl": "https://images.unsplash.com/photo-1626783296839-7d5a7793d777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWduZXNpdW0lMjBzcGFya3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magnesium spark"
+    },
+    {
+      "id": "element-aluminum",
+      "description": "Image of aluminum cans.",
+      "imageUrl": "https://images.unsplash.com/photo-1701055941867-bde7149645d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGNhbnN8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aluminum cans"
+    },
+    {
+      "id": "element-silicon",
+      "description": "Image of a computer microprocessor chip.",
+      "imageUrl": "https://images.unsplash.com/photo-1540761352041-7d28666d4e37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wdXRlciUyMGNoaXB8ZW58MHx8fHwxNzY0NzQ5OTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer chip"
+    },
+    {
+      "id": "element-phosphorus",
+      "description": "Image of a safety match igniting.",
+      "imageUrl": "https://images.unsplash.com/photo-1627876403281-b39ca8124c70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXRjaCUyMHN0aWNrfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "match stick"
+    },
+    {
+      "id": "element-sulfur",
+      "description": "Image of yellow sulfur crystals near a volcano.",
+      "imageUrl": "https://images.unsplash.com/photo-1649774576282-f2ef3c48d278?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdWxmdXIlMjB2b2xjYW5vfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sulfur volcano"
+    },
+    {
+      "id": "element-chlorine",
+      "description": "Image of a clear swimming pool.",
+      "imageUrl": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3dpbW1pbmclMjBwb29sfGVufDB8fHx8MTc2NDY5MjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "element-argon",
+      "description": "Image of a welder using an argon shield.",
+      "imageUrl": "https://images.unsplash.com/photo-1533578733369-7219f1c25560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWxkZXIlMjB3b3JraW5nfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "welder working"
+    },
+    {
+      "id": "element-potassium",
+      "description": "Image of a bunch of bananas, a food high in potassium.",
+      "imageUrl": "https://images.unsplash.com/photo-1556011281-39247e134551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5hbmFzJTIwZnJ1aXR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bananas fruit"
+    },
+    {
+      "id": "element-calcium",
+      "description": "Image of a calcium-based mineral or structure.",
+      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calcium mineral"
+    },
+    {
+      "id": "element-scandium",
+      "description": "Image of a high-performance bicycle frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bicycle frame"
+    },
+    {
+      "id": "element-titanium",
+      "description": "Image of a jet engine, which uses titanium alloys.",
+      "imageUrl": "https://images.unsplash.com/photo-1653937269765-1d848aad3cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amV0JTIwZW5naW5lfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jet engine"
+    },
+    {
+      "id": "element-vanadium",
+      "description": "Image of steel construction beams.",
+      "imageUrl": "https://images.unsplash.com/photo-1651611790023-53bd5b6fb59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2NDc4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel beams"
+    },
+    {
+      "id": "element-chromium",
+      "description": "Image of a chrome-plated car part.",
+      "imageUrl": "https://images.unsplash.com/photo-1658479025911-964f0a29cd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaHJvbWUlMjBjYXJ8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chrome car"
+    },
+    {
+      "id": "element-manganese",
+      "description": "Image of raw steel being produced.",
+      "imageUrl": "https://images.unsplash.com/photo-1697281435920-96ae28dbee14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMHByb2R1Y3Rpb258ZW58MHx8fHwxNzY0ODA1ODk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel production"
+    },
+    {
+      "id": "element-iron",
+      "description": "Image of a blacksmith working with iron.",
+      "imageUrl": "https://images.unsplash.com/photo-1671596638116-ec2feb09c74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibGFja3NtaXRoJTIwaXJvbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blacksmith iron"
+    },
+    {
+      "id": "element-cobalt",
+      "description": "Image of a vibrant blue cobalt glass.",
+      "imageUrl": "https://images.unsplash.com/photo-1573309069683-f061f3a42ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2JhbHQlMjBnbGFzc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cobalt glass"
+    },
+    {
+      "id": "element-nickel",
+      "description": "Image of US nickel coins.",
+      "imageUrl": "https://images.unsplash.com/photo-1560463274-61996154e7af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuaWNrZWwlMjBjb2luc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nickel coins"
+    },
+    {
+      "id": "element-copper",
+      "description": "Image of copper wiring.",
+      "imageUrl": "https://images.unsplash.com/photo-1648020265916-7d1d3a183a4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3BwZXIlMjB3aXJpbmd8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "copper wiring"
+    },
+    {
+      "id": "element-zinc",
+      "description": "Image of a galvanized steel fence.",
+      "imageUrl": "https://images.unsplash.com/photo-1519746832472-ce01993db1cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYWx2YW5pemVkJTIwZmVuY2V8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galvanized fence"
+    },
+    {
+      "id": "element-gallium",
+      "description": "Image of liquid gallium metal melting.",
+      "imageUrl": "https://images.unsplash.com/photo-1550852826-5369a2d5e585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYWxsaXVtJTIwbWV0YWx8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gallium metal"
+    },
+    {
+      "id": "element-germanium",
+      "description": "Image of fiber optic cables.",
+      "imageUrl": "https://images.unsplash.com/photo-1517181875630-f72350452109?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWJlciUyMG9wdGljc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fiber optics"
+    },
+    {
+      "id": "element-arsenic",
+      "description": "Image of pressure-treated wood.",
+      "imageUrl": "https://images.unsplash.com/photo-1713207051811-82d9e15c19fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cmVhdGVkJTIwd29vZHxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "treated wood"
+    },
+    {
+      "id": "element-selenium",
+      "description": "Image of stained glass, colored with selenium.",
+      "imageUrl": "https://images.unsplash.com/photo-1582221149334-9ed233ac15d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGFpbmVkJTIwZ2xhc3N8ZW58MHx8fHwxNzY0NzMwOTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stained glass"
+    },
+    {
+      "id": "element-bromine",
+      "description": "Image of a fire extinguisher, containing bromine compounds.",
+      "imageUrl": "https://images.unsplash.com/photo-1649836215936-41c76a724233?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXJlJTIwZXh0aW5ndWlzaGVyfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fire extinguisher"
+    },
+    {
+      "id": "element-krypton",
+      "description": "Image of a high-intensity krypton bulb.",
+      "imageUrl": "https://images.unsplash.com/photo-1513518647365-91830a8800b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWdodCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODAyNzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "light bulb"
     },
     {
       "id": "element-uranium",
@@ -75,7 +267,7 @@
     {
       "id": "hydrogen-water",
       "description": "Clean, clear water, representing hydrogen's presence on Earth.",
-      "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "clear water"
     },
     {

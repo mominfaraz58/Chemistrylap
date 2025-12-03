@@ -7,7 +7,7 @@ export type ElementInfo = {
   history: string;
   summary: string;
   imageId: string;
-  category: 'noble-gas' | 'alkali-metal' | 'alkaline-earth-metal' | 'diatomic-nonmetal' | 'polyatomic-nonmetal' | 'actinide';
+  category: 'noble-gas' | 'alkali-metal' | 'alkaline-earth-metal' | 'diatomic-nonmetal' | 'polyatomic-nonmetal' | 'actinide' | 'lanthanide' | 'transition-metal' | 'post-transition-metal' | 'metalloid';
   period: number;
   group: number;
   occurrence: string;

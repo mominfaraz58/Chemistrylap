@@ -14,8 +14,12 @@ const categoryColors: Record<string, string> = {
   'alkali-metal': 'bg-red-200 text-red-800',
   'alkaline-earth-metal': 'bg-orange-200 text-orange-800',
   'diatomic-nonmetal': 'bg-green-200 text-green-800',
-  'polyatomic-nonmetal': 'bg-blue-200 text-blue-800',
+  'polyatomic-nonmetal': 'bg-green-300 text-green-900',
+  'transition-metal': 'bg-blue-200 text-blue-800',
+  'post-transition-metal': 'bg-blue-300 text-blue-900',
+  'lanthanide': 'bg-indigo-200 text-indigo-800',
   'actinide': 'bg-pink-200 text-pink-800',
+  'metalloid': 'bg-yellow-200 text-yellow-800',
 };
 
 
@@ -37,7 +41,7 @@ export default function ElementsPage() {
                 <CardDescription className="text-xs truncate text-inherit">{element.name}</CardDescription>
               </CardHeader>
               <CardContent className="p-2 text-xs">
-                {element.atomicMass.toFixed(3)}
+                {typeof element.atomicMass === 'number' ? element.atomicMass.toFixed(3) : element.atomicMass}
               </CardContent>
             </Card>
           </Link>
