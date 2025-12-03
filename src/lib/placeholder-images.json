@@ -65,6 +65,18 @@
       "description": "A tesla coil discharging electricity.",
       "imageUrl": "https://images.unsplash.com/photo-1608904063217-4e24362cda27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZXNsYSUyMGNvaWx8ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tesla coil"
+    },
+    {
+      "id": "hydrogen-stars",
+      "description": "A colorful nebula showing stars forming, representing hydrogen in the universe.",
+      "imageUrl": "https://images.unsplash.com/photo-1531482530454-245c36e02508?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZWJ1bGElMjBzdGFyc3xlbnwwfHx8fDE3NjQ4MDM0NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nebula stars"
+    },
+    {
+      "id": "hydrogen-water",
+      "description": "Clean, clear water, representing hydrogen's presence on Earth.",
+      "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clear water"
     }
   ]
 }

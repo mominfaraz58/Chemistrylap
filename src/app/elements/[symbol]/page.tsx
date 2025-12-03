@@ -5,7 +5,8 @@ import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
-import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Binary, Globe } from 'lucide-react';
+import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Globe, Binary, BookOpen } from 'lucide-react';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import type { Metadata } from 'next';
 
 type Props = {
@@ -35,6 +36,8 @@ export default function ElementDetailPage({ params }: Props) {
   }
 
   const elementImage = placeholderImages.find((img) => img.id === element.imageId);
+  const hydrogenStarsImage = placeholderImages.find((img) => img.id === 'hydrogen-stars');
+  const hydrogenWaterImage = placeholderImages.find((img) => img.id === 'hydrogen-water');
 
   return (
     <div className="container mx-auto">
@@ -57,53 +60,85 @@ export default function ElementDetailPage({ params }: Props) {
               <p className="text-lg">{element.summary}</p>
             </CardContent>
           </Card>
-          <Card>
-            <CardHeader>
-              <CardTitle>History</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p>{element.history}</p>
-            </CardContent>
-          </Card>
-           <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2"><Globe /> Occurrence & Extraction</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div>
-                <h4 className="font-semibold">Where It's Found:</h4>
-                <p>{element.occurrence}</p>
-              </div>
-              <div>
-                <h4 className="font-semibold">How It's Captured:</h4>
-                <p>{element.extraction}</p>
-              </div>
-            </CardContent>
-          </Card>
-           <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2"><FlaskConical /> Common Reactions</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p>{element.reactions}</p>
-            </CardContent>
-          </Card>
-           <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2"><Atom /> Nuclear Properties</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p>{element.nuclear}</p>
-            </CardContent>
-          </Card>
-           <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2"><Factory /> Commercial Use</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p>{element.commercialUse}</p>
-            </CardContent>
-          </Card>
+
+          <Tabs defaultValue="details" className="w-full">
+            <TabsList>
+              <TabsTrigger value="details">Details</TabsTrigger>
+              <TabsTrigger value="reactions">Reactions & Uses</TabsTrigger>
+              <TabsTrigger value="nuclear">Nuclear Properties</TabsTrigger>
+            </TabsList>
+            <TabsContent value="details" className="mt-4 space-y-6">
+               <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><BookOpen /> History</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p>{element.history}</p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><Globe /> Occurrence</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <p>{element.occurrence}</p>
+                  {element.symbol === 'H' && (
+                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                      {hydrogenStarsImage && (
+                        <div>
+                           <Image src={hydrogenStarsImage.imageUrl} alt={hydrogenStarsImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenStarsImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">Vast nebulas are rich in Hydrogen, the birthplace of stars.</p>
+                        </div>
+                      )}
+                       {hydrogenWaterImage && (
+                        <div>
+                          <Image src={hydrogenWaterImage.imageUrl} alt={hydrogenWaterImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenWaterImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">On Earth, Hydrogen is a key component of water (H₂O).</p>
+                        </div>
+                       )}
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><Binary /> Extraction</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p>{element.extraction}</p>
+                </CardContent>
+              </Card>
+            </TabsContent>
+            <TabsContent value="reactions" className="mt-4 space-y-6">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><FlaskConical /> Common Reactions</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p>{element.reactions}</p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><Factory /> Commercial Use</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p>{element.commercialUse}</p>
+                </CardContent>
+              </Card>
+            </TabsContent>
+             <TabsContent value="nuclear" className="mt-4">
+               <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2"><Atom /> Nuclear Properties</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p>{element.nuclear}</p>
+                </CardContent>
+              </Card>
+            </TabsContent>
+          </Tabs>
+
         </div>
         <div className="space-y-6">
           {elementImage && (
