@@ -77,6 +77,24 @@
       "description": "Clean, clear water, representing hydrogen's presence on Earth.",
       "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "clear water"
+    },
+    {
+      "id": "hydrogen-electrolysis",
+      "description": "A lab setup showing the electrolysis of water, with bubbles rising from electrodes.",
+      "imageUrl": "https://images.unsplash.com/photo-1492962827063-e5ea0d8c01f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3YXRlciUyMGVsZWN0cm9seXNpc3xlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water electrolysis"
+    },
+    {
+      "id": "hydrogen-fuel-cell",
+      "description": "A diagram or photo of a hydrogen fuel cell, a clean energy technology.",
+      "imageUrl": "https://images.unsplash.com/photo-1611807527279-f6ac568cd4f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdWVsJTIwY2VsbHxlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fuel cell"
+    },
+    {
+      "id": "hydrogen-rocket",
+      "description": "A rocket launching, powered by liquid hydrogen and oxygen.",
+      "imageUrl": "https://images.unsplash.com/photo-1517976487492-5750f3195933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzY0Nzk0MDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rocket launch"
     }
   ]
 }

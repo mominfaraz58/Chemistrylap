@@ -38,6 +38,9 @@ export default function ElementDetailPage({ params }: Props) {
   const elementImage = placeholderImages.find((img) => img.id === element.imageId);
   const hydrogenStarsImage = placeholderImages.find((img) => img.id === 'hydrogen-stars');
   const hydrogenWaterImage = placeholderImages.find((img) => img.id === 'hydrogen-water');
+  const hydrogenElectrolysisImage = placeholderImages.find((img) => img.id === 'hydrogen-electrolysis');
+  const hydrogenFuelCellImage = placeholderImages.find((img) => img.id === 'hydrogen-fuel-cell');
+  const hydrogenRocketImage = placeholderImages.find((img) => img.id === 'hydrogen-rocket');
 
   return (
     <div className="container mx-auto">
@@ -106,6 +109,12 @@ export default function ElementDetailPage({ params }: Props) {
                 </CardHeader>
                 <CardContent>
                   <p>{element.extraction}</p>
+                   {element.symbol === 'H' && hydrogenElectrolysisImage && (
+                        <div className="mt-4">
+                          <Image src={hydrogenElectrolysisImage.imageUrl} alt={hydrogenElectrolysisImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenElectrolysisImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenElectrolysisImage.description}</p>
+                        </div>
+                    )}
                 </CardContent>
               </Card>
             </TabsContent>
@@ -124,6 +133,22 @@ export default function ElementDetailPage({ params }: Props) {
                 </CardHeader>
                 <CardContent>
                   <p>{element.commercialUse}</p>
+                   {element.symbol === 'H' && (
+                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                      {hydrogenFuelCellImage && (
+                        <div>
+                           <Image src={hydrogenFuelCellImage.imageUrl} alt={hydrogenFuelCellImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenFuelCellImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">Hydrogen fuel cells combine hydrogen and oxygen to produce electricity, with water as the only byproduct.</p>
+                        </div>
+                      )}
+                       {hydrogenRocketImage && (
+                        <div>
+                          <Image src={hydrogenRocketImage.imageUrl} alt={hydrogenRocketImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenRocketImage.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">Liquid hydrogen is a powerful rocket fuel, reacting with oxygen to provide immense thrust.</p>
+                        </div>
+                       )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             </TabsContent>
