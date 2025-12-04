@@ -1,7 +1,7 @@
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, History, Waves, Lightbulb } from 'lucide-react';
+import { AlertTriangle, History, Waves, Lightbulb, Zap } from 'lucide-react';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 
@@ -59,31 +59,30 @@ export default function TeslaDevicePage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <p>
-              The core principle behind Tesla's alleged device is <strong>mechanical resonance</strong>. Every object has a natural frequency at which it will vibrate if disturbed.
+              The core principle behind Tesla's alleged device is <strong>mechanical resonance</strong>. Every physical object has a natural frequency at which it will vibrate if disturbed. Think of pushing someone on a swing: if you push at just the right time (at its resonant frequency), the swing goes higher and higher with minimal effort.
             </p>
             <p>
-              If you apply a periodic force to an object at its resonant frequency, the amplitude of the vibration will increase dramatically. A famous example is a singer shattering a wine glass by singing a note at its exact resonant frequency.
+              Tesla's idea was to apply this principle to a large structure. By applying a small, periodic force from his oscillator at the exact resonant frequency of a building, the vibrational energy would accumulate in the structure, causing the vibrations to grow dramatically in amplitude.
             </p>
             <p>
-              Theoretically, if a small oscillator could match the resonant frequency of a large structure like a bridge or building, it could transfer a significant amount of energy and cause large-scale vibrations.
+              While the idea of shaking an entire building to pieces with a small device is likely an exaggeration, the principle of resonance is a real and powerful phenomenon used in everything from musical instruments to MRI machines.
             </p>
           </CardContent>
         </Card>
       </div>
       <Card className="mt-8">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2"><Lightbulb /> Feasibility and Components</CardTitle>
+            <CardTitle className="flex items-center gap-2"><Lightbulb /> How It Was Made & How It Worked</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
-            <p className="text-muted-foreground">While the "earthquake" effect is likely exaggerated, the device itself, known as a "Teleforce" oscillator, was real. Its primary purpose was to generate high-frequency electrical currents.</p>
-            <p>The components would have been based on 19th-century technology:</p>
-            <ul className="list-disc list-inside space-y-2">
-              <li><strong>Steam Engine or Pneumatic Piston:</strong> A power source to drive a piston up and down at high speed.</li>
-              <li><strong>Magnetic Core and Coils:</strong> The piston would move a magnetic core inside electrical coils, inducing an alternating current. The frequency was determined by the speed of the piston.</li>
-              <li><strong>Tuning Mechanism:</strong> A way to adjust the pressure or flow of steam/air to change the piston's frequency, allowing Tesla to "tune" it.</li>
-              <li><strong>Sturdy Casing:</strong> A robust iron or steel casing to contain the immense pressures and forces generated.</li>
+            <p className="text-muted-foreground">While the "earthquake" effect is likely exaggerated, the device itself, which Tesla called his "electro-mechanical oscillator," was real. Its main purpose was not to cause earthquakes, but to generate high-frequency alternating electrical currents. It worked by converting one form of energy into another.</p>
+            <ul className="list-disc list-inside space-y-4">
+              <li><strong>Power Source:</strong> The device was driven by a <strong className="text-foreground">steam engine</strong>. High-pressure steam was fed into a chamber, pushing a piston back and forth at high speed. This converted the thermal energy of the steam into kinetic (mechanical) energy.</li>
+              <li><strong>The Oscillator Engine:</strong> The core of the device was an "air cushion" piston that was electromagnetically controlled. It moved within a casing with virtually no friction, allowing it to achieve very high oscillation speeds. Tesla claimed it could be tuned with "watch-like precision."</li>
+              <li><strong>Energy Conversion:</strong> The rapid back-and-forth motion of the piston was the "earthquake" part. When clamped to a platform, it transferred this vibrational energy directly into the structure. For its electrical purpose, this motion would move a magnetic core inside coils of wire, inducing a high-frequency alternating current. This converted the mechanical energy into electrical energy.</li>
+              <li><strong>Tuning to a Frequency:</strong> The "earthquake" effect relied on tuning. By precisely controlling the steam pressure and the electromagnetic settings, Tesla could adjust the frequency of the piston's oscillations. The goal was to match the natural resonant frequency of the object he was shaking. When the frequencies matched, every push from the oscillator added to the object's vibration, causing the shaking to intensify dramatically.</li>
             </ul>
-             <p className="font-semibold mt-4">In reality, the energy required to cause a significant earthquake is orders of magnitude greater than what such a small device could produce. Buildings also have complex damping effects that dissipate vibrational energy. The story remains a fascinating blend of scientific fact and sensational myth.</p>
+             <p className="font-semibold mt-4">In reality, the energy required to cause a significant earthquake is orders of magnitude greater than what such a device could produce. Buildings also have complex damping effects (internal friction, flexibility) that dissipate vibrational energy. The story remains a fascinating blend of scientific fact and sensational myth.</p>
           </CardContent>
         </Card>
     </div>
