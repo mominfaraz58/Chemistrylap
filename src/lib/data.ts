@@ -69,7 +69,7 @@ export const elements: ElementInfo[] = [
     atomicMass: 9.0122,
     electronConfiguration: '[He] 2s²',
     electronShells: [2, 2],
-    history: '🔬 **How Beryllium Was First Found – Easy Story**\n\nLong time ago, in 1798, a scientist named **Louis-Nicolas Vauquelin** was curious:\n\n“Why are emerald and beryl gemstones so strong?”\n\nSo he did a simple experiment:\n\n1. He crushed emeralds into powder\n2. Mixed them with a strong chemical\n3. A new white powder came out\n4. That white powder turned into a metal no one knew before\n\nThat new metal was named Beryllium.\n\n👉 So basically: While studying gemstones, a brand-new element was discovered.',
+    history: 'Long time ago, in 1798, a scientist named **Louis-Nicolas Vauquelin** was curious: “Why are emerald and beryl gemstones so strong?” So he did a simple experiment:\n\n1. He crushed emeralds into powder\n2. Mixed them with a strong chemical\n3. A new white powder came out\n4. That white powder turned into a metal no one knew before\n\nThat new metal was named Beryllium.\n\n👉 So basically: While studying gemstones, a brand-new element was discovered.',
     summary: 'Beryllium is a steel-gray, strong, lightweight yet brittle alkaline earth metal. It is one of the lightest metals and has a very high melting point. While safe in solid form, its dust is extremely hazardous if inhaled.',
     imageId: 'element-beryllium',
     relatedImageIds: ['beryllium-emerald', 'beryllium-satellite', 'beryllium-xray', 'beryllium-connectors', 'beryllium-reactor'],
@@ -80,7 +80,8 @@ export const elements: ElementInfo[] = [
     extraction: '⚒️ **How Companies Take Beryllium Out**\n\nCompanies follow a step-by-step process:\n\n1. Mine the stones (bertrandite or beryl).\n2. Crush them into dust.\n3. The dust is dissolved in acid to create a solution.\n4. Through chemical processes, a pure beryllium compound is precipitated.\n5. This compound is then converted to beryllium fluoride or chloride and reduced with another metal (like magnesium) at high temperatures to get pure beryllium metal.',
     reactions: '🧪 **How Beryllium Reacts**\n\nBeryllium is quite stable and doesn\'t like to react easily.\n\n✔ It forms a thin, strong layer of oxide on its surface that protects it from reacting with **air** or **water**.\n✔ It will react with strong acids.\n\n👉 **Solid beryllium = safe to handle**\n👉 **Beryllium dust = extremely harmful if breathed in**, as it can cause a serious lung disease called berylliosis.',
     nuclear: '⚛️ **Nuclear Properties**\n\nBeryllium is very special in the nuclear world because it is almost transparent to neutrons.\n\n✔ Used as a **reflector** or **moderator** in nuclear reactors. It bounces stray neutrons back into the core to keep the reaction going efficiently.\n✔ It is also used in some neutron sources. When mixed with an alpha emitter like Polonium or Radium, it releases a stream of neutrons, which can be used to kick-start a nuclear chain reaction.',
-    commercialUse: "🚀 **Where We Use Beryllium Today**\n\nBeryllium is loved because it is:\n\n✔ very light\n✔ very strong and stiff\n✔ stable at high temperatures\n\nSo companies use it to make:\n\n✔ **Aerospace**: Satellites, spacecraft components, and high-speed aircraft.\n✔ **X-ray Machines**: It is transparent to X-rays, making it perfect for the windows that let X-rays out.\n✔ **Electronics**: In connectors and contacts for phones and computers (as copper-beryllium alloy).\n✔ **Nuclear Reactors**: As reflectors and moderators."
+    commercialUse: "🚀 **Where We Use Beryllium Today**\n\nBeryllium is loved because it is:\n\n✔ very light\n✔ very strong and stiff\n✔ stable at high temperatures\n\nSo companies use it to make:\n\n✔ **Aerospace**: Satellites, spacecraft components, and high-speed aircraft.\n✔ **X-ray Machines**: It is transparent to X-rays, making it perfect for the windows that let X-rays out.\n✔ **Electronics**: In connectors and contacts for phones and computers (as copper-beryllium alloy).\n✔ **Nuclear Reactors**: As reflectors and moderators.",
+    structure: '🧱 **Beryllium’s Body (Structure)**\n\nBeryllium atoms are arranged in a hexagonal shape (HCP). This makes the metal:\n\n✔ Very strong\n✔ Very stiff\n✔ Very light'
   },
   {
     name: 'Boron',
@@ -175,7 +176,7 @@ export const elements: ElementInfo[] = [
     extraction: "⚒️ **How We Get Fluorine**\n\nExtracting fluorine is **extremely difficult and dangerous**, following the method pioneered by Moissan.\n\n1. It is produced by the electrolysis of a solution of potassium hydrogen difluoride (KHF₂) in **anhydrous (water-free) hydrogen fluoride (HF)**.\n2. The process must be completely free of water, because fluorine reacts explosively with it.\n3. The entire apparatus must be made of materials that can resist fluorine's extreme reactivity, such as Monel (a nickel-copper alloy).",
     reactions: "⚗️ **How Fluorine Reacts**\n\nFluorine is the **king of reactivity**. It wants to steal an electron more than any other element.\n\n✔ It reacts **explosively** with many substances, including hydrogen. The reaction with hydrogen is so violent it will occur even in the dark and at cold temperatures.\n✔ It will make wood and water burst into flames on contact.\n✔ It is one of the few elements that can force noble gases like Xenon to form compounds.\n✔ It produces **hydrogen fluoride (HF)** when reacting with hydrogen-containing compounds. HF is an extremely corrosive and toxic acid that can cause severe, deep tissue burns.",
     nuclear: '⚛️ **Nuclear Properties**\n\nFluorine is essential for the nuclear fuel cycle.\n\n✔ It is used to create **Uranium Hexafluoride (UF₆)**.\n✔ UF₆ is a gas, even at relatively low temperatures. This gaseous form is used in **gas centrifuges** to separate the fissile Uranium-235 isotope from the more common Uranium-238.\n✔ This **enrichment process** is a critical step for making fuel for nuclear reactors and material for nuclear weapons.',
-    commercialUse: " Teflon pans, which have a non-stick coating made of Polytetrafluoroethylene (PTFE), a fluorine-based polymer (a fluoropolymer).\n✔ **Refrigerants**: Used to make compounds like Freon (CFCs and HCFCs), although these are now being phased out due to environmental concerns.\n✔ **Toothpaste**: Added as sodium fluoride or stannous fluoride to strengthen tooth enamel and prevent cavities.\n✔ **Pharmaceuticals**: Many drugs, including the antidepressant Prozac and the antibiotic Cipro, contain fluorine atoms."
+    commercialUse: "🍳 **Where We Use Fluorine**\n\nFluorine compounds are everywhere:\n\n✔ **Non-Stick Coatings**: Teflon pans, which have a non-stick coating made of Polytetrafluoroethylene (PTFE), a fluorine-based polymer (a fluoropolymer).\n✔ **Refrigerants**: Used to make compounds like Freon (CFCs and HCFCs), although these are now being phased out due to environmental concerns.\n✔ **Toothpaste**: Added as sodium fluoride or stannous fluoride to strengthen tooth enamel and prevent cavities.\n✔ **Pharmaceuticals**: Many drugs, including the antidepressant Prozac and the antibiotic Cipro, contain fluorine atoms."
   },
   {
     name: 'Neon',
@@ -193,8 +194,8 @@ export const elements: ElementInfo[] = [
     occurrence: "🌍 **Where Neon Lives**\n\nNeon is a **noble gas**, and it's quite rare on Earth.\n\n✔ Its only commercial source is the **Earth's atmosphere**, where it exists in trace amounts (about 1 part in 55,000, or 18.2 ppm).\n✔ In the universe, however, it is the fifth most abundant element.\n✔ Like helium, it's so light that any neon not trapped by Earth's gravity would escape into space.",
     extraction: "⚒️ **How We Get Neon**\n\nNeon is a byproduct of the process used to separate air into oxygen and nitrogen for industrial use.\n\n1. Air is turned into a liquid through cryogenic cooling.\n2. During the **fractional distillation** process, different gases boil at different temperatures.\n3. A stream of gas that contains both helium and neon is collected.\n4. The helium is then separated from the neon, often by using activated charcoal which absorbs the neon, leaving the helium behind.",
     reactions: "⚗️ **How Neon Reacts**\n\nLike helium, Neon is a **noble gas** and is extremely unreactive. For all practical purposes, it does not react with anything.\n\n✔ Its outer electron shell is completely full, so it has no reason to bond with other elements.\n✔ It forms no known stable compounds.\n✔ It is completely inert, non-toxic, and does not produce any dangerous gases.",
-    nuclear: '⚛️ **Nuclear Properties**\n\nNeon has three stable isotopes. It does not have any significant applications in the nuclear field, as it is very stable and does not readily interact with neutrons or other radiation.',
-    commercialUse: "💡 **Where We Use Neon**\n\nNeon is famous for one thing above all else:\n\n✔ **Neon Signs**: When a high-voltage electric current is passed through a sealed glass tube of low-pressure neon gas, it glows with a brilliant, unmistakable **reddish-orange light**. This is the classic 'neon' sign.\n✔ **Other \"Neon\" Signs**: While we call all such signs 'neon', different gases are used to make different colors (e.g., argon for blue, helium for pink).\n✔ **Lasers**: Helium-neon (HeNe) lasers are common red lasers used in lab experiments, barcode scanners, and for optical demonstrations.\n✔ **Cryogenics**: Liquid neon can be used as a cryogenic refrigerant. It has over 40 times the refrigerating capacity of liquid helium and 3 times that of liquid hydrogen."
+    nuclear: '⚛️ **Nuclear Properties**\n\nNeon has three stable isotopes. It does not have any significant applications in the nuclear field.',
+    commercialUse: "💡 **Where We Use Neon**\n\nNeon is famous for one thing above all else:\n\n✔ **Neon Signs**: When a high-voltage electric current is passed through a sealed glass tube of low-pressure neon gas, it glows with a brilliant, unmistakable **reddish-orange light**. This is the classic 'neon' sign.\n✔ **Other \"Neon\" Signs**: While we call all such signs 'neon', different gases are used to make different colors (e.g., argon for blue).\n✔ **Lasers**: Helium-neon (HeNe) lasers are common red lasers used in lab experiments, barcode scanners, and for optical demonstrations.\n✔ **Cryogenics**: Liquid neon can be used as a cryogenic refrigerant, though it's less common and more expensive than liquid nitrogen."
   },
   {
     name: 'Sodium',
@@ -396,17 +397,17 @@ export const elements: ElementInfo[] = [
     atomicMass: 44.956,
     electronConfiguration: '[Ar] 3d¹ 4s²',
     electronShells: [2, 8, 9, 2],
-    history: 'Discovered by Lars Fredrik Nilson in 1879 in the minerals euxenite and gadolinite.',
-    summary: 'Scandium is a silvery-white metallic d-block element. It has historically been classified as a rare-earth element, together with yttrium and the lanthanides.',
+    history: 'Discovered by **Lars Fredrik Nilson** in 1879 while studying rare earth minerals in Sweden. He named it Scandium in honor of Scandinavia. Its existence and properties were predicted by **Dmitri Mendeleev** years earlier, who called it "ekaboron".',
+    summary: 'Scandium is a silvery-white, lightweight, and surprisingly strong transition metal. It\'s not well-known to the public but is a powerful secret ingredient in high-performance materials, especially when alloyed with aluminum.',
     imageId: 'element-scandium',
     category: 'transition-metal',
     period: 4,
     group: 3,
-    occurrence: 'Found in rare minerals from Scandinavia. It is also found in trace amounts in uranium ores.',
-    extraction: 'A byproduct of uranium mill tailings processing.',
-    reactions: 'Tarnishes in air and burns easily. Reacts with water.',
-    nuclear: 'The radioactive isotope Scandium-46 is used as a tracing agent in oil refineries.',
-    commercialUse: 'Alloys of aluminum-scandium are used in the aerospace industry and for high-performance sports equipment (bicycle frames, baseball bats). Used in high-intensity metal halide lamps.'
+    occurrence: 'Extremely rare. It is not found in concentrated deposits but is widely distributed in trace amounts (parts per million) in over 800 minerals. Major sources are byproducts from **uranium** and **rare-earth element** processing in China and Russia.',
+    extraction: 'It is very difficult and expensive to extract. It is obtained as a byproduct of refining other ores. The process involves complex chemical separations to isolate the tiny amounts of scandium from much larger quantities of other elements.',
+    reactions: 'Fairly reactive. It tarnishes in air, developing a slightly yellowish or pinkish cast. It burns easily and reacts with water. It is not considered highly toxic but its compounds should be handled with care.',
+    nuclear: 'The radioactive isotope Scandium-46 is used as a tracing agent in oil refineries to monitor the efficiency of the oil cracking process.',
+    commercialUse: '✔ **Aerospace**: The primary use is in **aluminum-scandium alloys**. Adding a tiny amount of scandium to aluminum creates an incredibly strong, lightweight, and corrosion-resistant material used for fighter jets and other high-performance aircraft. ✔ **Sports Equipment**: These alloys are used to make high-end **bicycle frames**, lacrosse sticks, and baseball bats that are both very light and durable. ✔ **Lighting**: Used in high-intensity metal-halide lamps to produce light that is very similar to natural sunlight, ideal for film and television studios.'
   },
   {
     name: 'Titanium',
@@ -415,17 +416,17 @@ export const elements: ElementInfo[] = [
     atomicMass: 47.867,
     electronConfiguration: '[Ar] 3d² 4s²',
     electronShells: [2, 8, 10, 2],
-    history: 'Discovered by William Gregor in 1791. Named by Martin Heinrich Klaproth after the Titans of Greek mythology.',
-    summary: 'Titanium is a lustrous transition metal with a silver color, low density, and high strength. It is highly resistant to corrosion in sea water, aqua regia, and chlorine.',
+    history: 'Discovered in 1791 by amateur geologist **William Gregor** in England. It was named by German chemist **Martin Klaproth** after the **Titans** of Greek mythology, known for their immense strength. However, pure titanium metal was not produced until 1910.',
+    summary: 'Titanium is a lustrous silver-colored metal famous for its incredible **strength-to-weight ratio**. It is as strong as some steels but 45% lighter. It is also extraordinarily resistant to corrosion, especially from seawater.',
     imageId: 'element-titanium',
     category: 'transition-metal',
     period: 4,
     group: 4,
-    occurrence: 'Found in the minerals rutile and ilmenite.',
-    extraction: 'Extracted using the Kroll process, which involves reducing titanium tetrachloride with magnesium.',
-    reactions: 'Resistant to corrosion due to a passivating oxide film.',
-    nuclear: 'Used in some nuclear waste storage containers.',
-    commercialUse: 'Used in high-performance alloys for aerospace (jet engines, spacecraft), medical implants, and sports equipment. Titanium dioxide is a widely used white pigment in paint, plastics, and toothpaste.'
+    occurrence: 'The ninth most abundant element in the Earth\'s crust. It is not found as a pure metal but in minerals, primarily **rutile** (titanium dioxide) and **ilmenite**. Major producers are Australia, South Africa, and Canada.',
+    extraction: 'Extracting titanium is a difficult and expensive multi-step process called the **Kroll Process**. It involves converting the ore to titanium tetrachloride (a liquid) and then reducing it with molten magnesium in a sealed vessel at very high temperatures.',
+    reactions: 'Extremely resistant to corrosion because, like aluminum, it instantly forms a very thin, tough, and stable **passivating oxide layer** when exposed to air. This layer protects the metal beneath from almost all forms of attack by acids, chlorine, and saltwater.',
+    nuclear: 'Used in some long-term nuclear waste storage containers due to its exceptional corrosion resistance.',
+    commercialUse: '✔ **Pigments**: Over 95% of all titanium mined is used to produce **titanium dioxide (TiO₂)**, an intensely white, non-toxic, and durable pigment used in paint, plastics, paper, and sunscreen. ✔ **Aerospace**: The metal is crucial for making aircraft frames, jet engines, and spacecraft due to its strength, light weight, and resistance to high temperatures. ✔ **Medical Implants**: Because it is non-toxic and biocompatible (the body does not reject it), it is widely used for hip and knee replacements, dental implants, and bone screws. ✔ **Sporting Goods**: Used in high-end golf clubs, tennis rackets, and bicycle frames.'
   },
   {
     name: 'Vanadium',
@@ -434,17 +435,17 @@ export const elements: ElementInfo[] = [
     atomicMass: 50.942,
     electronConfiguration: '[Ar] 3d³ 4s²',
     electronShells: [2, 8, 11, 2],
-    history: 'Discovered by Andrés Manuel del Río in 1801, but he was convinced it was just impure chromium. Rediscovered by Nils Gabriel Sefström in 1830.',
-    summary: 'Vanadium is a hard, silvery-grey, ductile transition metal. It is chemically resistant to alkalis and sulfuric and hydrochloric acids.',
+    history: 'First discovered in 1801 by **Andrés Manuel del Río** in Mexico, who named it "erythronium". However, he was later convinced by other chemists that he had just found impure chromium. It was rediscovered in 1830 by **Nils Sefström** in Sweden, who named it Vanadium after **Vanadís**, the Old Norse name for the Scandinavian goddess of beauty, because of the beautiful colors of its compounds.',
+    summary: 'Vanadium is a hard, silvery-grey, ductile metal. It\'s a tough element that is primarily used as an additive to make steel alloys much stronger and more shock-resistant.',
     imageId: 'element-vanadium',
     category: 'transition-metal',
     period: 4,
     group: 5,
-    occurrence: 'Found in about 65 minerals, including vanadinite, carnotite, and patronite.',
-    extraction: 'Obtained by reducing vanadium pentoxide with calcium in a pressure vessel.',
-    reactions: 'Resistant to corrosion due to a protective oxide layer.',
-    nuclear: 'Vanadium alloys have low neutron-absorption cross-sections, making them suitable for use in nuclear reactors.',
-    commercialUse: 'About 85% of produced vanadium is used as a steel additive to make high-strength steel alloys. Vanadium-aluminum-titanium alloys are used in jet engines.'
+    occurrence: 'Found in about 65 different minerals, including **vanadinite**, carnotite, and patronite. It is also found in some crude oils and coal deposits. Major producers are China, South Africa, and Russia.',
+    extraction: 'Most vanadium is obtained by first crushing the ore and roasting it with salt. This converts it to sodium vanadate, which can be leached out with water. It is then precipitated and heated to form vanadium pentoxide (V₂O₅), which is then reduced with another metal like aluminum to produce pure vanadium.',
+    reactions: 'Quite stable and corrosion-resistant due to a protective oxide film. It resists attack by alkalis and non-oxidizing acids, but will be attacked by strong oxidizing acids like nitric acid.',
+    nuclear: 'Vanadium alloys have a low neutron-absorption cross-section, which makes them potentially useful for structural components inside nuclear fusion reactors.',
+    commercialUse: '✔ **Steel Alloys**: About 85% of all vanadium is used to make **ferrovanadium**, an additive for steel. Just a small amount of vanadium makes steel significantly stronger, tougher, and more heat-resistant. This steel is used for tools (like wrenches and screwdrivers), engine components (crankshafts), and structural steel for buildings. ✔ **Aerospace**: Titanium-aluminum-vanadium alloys are used in jet engines and high-speed airframes. ✔ **Energy Storage**: Vanadium is used in **vanadium redox flow batteries**, a type of large-scale rechargeable battery used for grid energy storage to back up power grids and store energy from solar and wind farms.'
   },
   {
     name: 'Chromium',
@@ -453,17 +454,17 @@ export const elements: ElementInfo[] = [
     atomicMass: 51.996,
     electronConfiguration: '[Ar] 3d⁵ 4s¹',
     electronShells: [2, 8, 13, 1],
-    history: 'Discovered by Louis-Nicolas Vauquelin in 1797.',
-    summary: 'Chromium is a steely-gray, lustrous, hard and brittle transition metal. It is valued for its high corrosion resistance and hardness.',
+    history: 'Discovered by French chemist **Louis-Nicolas Vauquelin** in 1797 from a Siberian red lead ore. He was amazed by the variety of colors of its compounds and named it Chromium from the Greek word **"chroma,"** meaning color.',
+    summary: 'Chromium is a steely-gray, lustrous, hard, and brittle metal. It is famous for its incredible resistance to corrosion and its ability to take a high polish, making it a popular protective and decorative coating.',
     imageId: 'element-chromium',
     category: 'transition-metal',
     period: 4,
     group: 6,
-    occurrence: 'Primarily found in the mineral chromite (iron chromium oxide).',
-    extraction: 'Chromite is roasted and leached to form sodium dichromate, which is then reduced with carbon to chromium(III) oxide and finally reduced with aluminum.',
-    reactions: 'Highly resistant to corrosion.',
+    occurrence: 'The primary and only commercially viable ore is **chromite** (iron chromium oxide). Major deposits are found in South Africa, India, Kazakhstan, and Turkey.',
+    extraction: 'Chromite ore is heated with aluminum or silicon in a powerful reduction reaction to produce ferrochromium, an iron-chromium alloy. Pure chromium is produced by further processing of chromite ore to chromium oxide, followed by reduction with aluminum.',
+    reactions: 'Extremely resistant to corrosion. It forms a hard, invisible, passive oxide layer on its surface that protects it from air and water. This is why it is used for plating.',
     nuclear: 'Not a significant use in nuclear applications.',
-    commercialUse: 'Used in chrome plating for a decorative, corrosion-resistant finish. Used to make stainless steel and other alloys. Chromium compounds are used as pigments.'
+    commercialUse: '✔ **Stainless Steel**: The most important use of chromium is to make **stainless steel** (an alloy of iron, chromium, and sometimes nickel). The chromium is what makes the steel "stainless" by providing corrosion resistance. ✔ **Chrome Plating**: Used as a shiny, protective plating on car parts (bumpers, rims), bathroom fixtures, and tools. ✔ **Pigments**: Chromium compounds are used to produce a wide range of colors in paints and dyes, such as chrome yellow, chrome green, and red (from rubies). ✔ **Wood Preservatives**: Chromated copper arsenate (CCA) has been used to pressure-treat wood to protect it from rot and insects, though its use is now restricted.'
   },
   {
     name: 'Manganese',
@@ -472,19 +473,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 54.938,
     electronConfiguration: '[Ar] 3d⁵ 4s²',
     electronShells: [2, 8, 13, 2],
-    history: 'Known since ancient times in pigments. Isolated by Johan Gottlieb Gahn in 1774.',
-    summary: 'Manganese is a hard, brittle, silvery metal. It is a transition metal that is too brittle to be used in its pure form, but is essential in alloys.',
+    history: 'Compounds of manganese have been used since ancient times. Manganese dioxide was used by Egyptian and Roman glassmakers to remove the green tint from glass. It was first isolated as a metal in 1774 by the Swedish chemist **Johan Gottlieb Gahn**.',
+    summary: 'Manganese is a hard, brittle, silvery-gray metal that looks similar to iron. It is too brittle to be used as a pure metal, but it is an absolutely essential ingredient in the manufacturing of steel and other alloys.',
     imageId: 'element-manganese',
     category: 'transition-metal',
     period: 4,
     group: 7,
-    occurrence: 'Found in minerals like pyrolusite and rhodochrosite.',
-    extraction: 'Primarily from pyrolusite ore, smelted in a blast furnace or electric furnace.',
-    reactions: 'Reacts slowly with water. Tarnishes in air.',
+    occurrence: 'Found in many minerals, with **pyrolusite** (manganese dioxide) and **rhodochrosite** (manganese carbonate) being the most important. It is also found in large nodules on the ocean floor. Major producers are South Africa, Australia, China, and Gabon.',
+    extraction: 'Most manganese is produced as **ferromanganese** for the steel industry by smelting a mixture of iron ore and manganese ore with carbon in a blast furnace.',
+    reactions: 'A fairly reactive metal. It tarnishes slowly in air and reacts slowly with cold water to form manganese hydroxide and hydrogen gas.',
     nuclear: 'Not a significant use in nuclear applications.',
-    commercialUse: 'Essential for iron and steel production, where it acts as a deoxidizer and alloying element to improve strength and toughness. Used in aluminum alloys and in some batteries.'
+    commercialUse: '✔ **Steelmaking**: This is its most critical use. Over 90% of manganese produced is used in the steel industry. It acts as a deoxidizer (removing oxygen) and, more importantly, as an alloying element that dramatically increases the strength, toughness, and hardness of steel. Modern steel simply cannot be made without it. ✔ **Aluminum Alloys**: It is the most common alloying element in aluminum, used in beverage cans to increase strength and corrosion resistance. ✔ **Batteries**: Manganese dioxide is used in standard and alkaline disposable batteries.'
   },
-
   {
     name: 'Iron',
     symbol: 'Fe',
@@ -492,19 +492,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 55.845,
     electronConfiguration: '[Ar] 3d⁶ 4s²',
     electronShells: [2, 8, 14, 2],
-    history: 'Used by humans since the Iron Age, around 1200 BC.',
-    summary: 'Iron is a metal that belongs to the first transition series and group 8 of the periodic table. It is by mass the most common element on Earth, forming much of Earth\'s outer and inner core.',
+    history: 'Iron has been used since prehistoric times, with the **Iron Age** starting around 1200 BC. Before smelting was discovered, ancient peoples used iron from meteorites. Its name comes from the Anglo-Saxon word "iron" and its symbol Fe comes from its Latin name, **ferrum**.',
+    summary: 'Iron is a silvery-gray metal that is the backbone of the modern world. By mass, it is the most common element on Earth, forming much of our planet\'s core. It is abundant, strong, and easy to work with, but its major weakness is that it corrodes (rusts) easily.',
     imageId: 'element-iron',
     category: 'transition-metal',
     period: 4,
     group: 8,
-    occurrence: 'Fourth most abundant element in the Earth\'s crust. Found in ores like hematite and magnetite.',
-    extraction: 'Extracted from its ores in a blast furnace by reducing them with coke (carbon).',
-    reactions: 'Rusts (corrodes) in the presence of air and water to form iron(III) oxide.',
-    nuclear: 'Iron-56 is the most common isotope of iron and has one of the most stable nuclei of all isotopes. It is the endpoint of stellar nucleosynthesis in most large stars.',
-    commercialUse: 'Vast majority is used to make steel, an alloy of iron and carbon. Steel is used in construction, machinery, and transportation. Iron compounds are used in magnets and as industrial catalysts.'
+    occurrence: 'The fourth most abundant element in the Earth\'s crust. It is almost never found as a pure metal, but is widespread in its ores, primarily **hematite** and **magnetite**. The world\'s largest producers are Australia, Brazil, and China.',
+    extraction: 'Extracted in a **blast furnace**. Iron ore, coke (a source of carbon), and limestone are added to the top of a giant furnace. Hot air is blasted in from the bottom. The coke burns, producing heat and carbon monoxide, which reduces the iron ore to molten iron. The limestone removes impurities.',
+    reactions: 'The most famous reaction is rusting. In the presence of air and water, iron reacts to form hydrated iron(III) oxide, a reddish-brown, flaky substance we call **rust**. This corrosion is a major problem for iron and steel structures.',
+    nuclear: 'Iron-56, the most common isotope of iron, has one of the most stable nuclei of all elements. It represents the final endpoint of nuclear fusion in most large stars. Heavier elements are not formed by fusion, but by supernova explosions.',
+    commercialUse: '✔ **Steel**: By far the most important use. The vast majority of iron is used to make **steel**, an alloy of iron and carbon. Steel\'s versatility, strength, and low cost make it the most important construction and engineering material in the world, used for everything from skyscrapers and bridges to cars and paperclips. ✔ **Cast Iron**: Used for engine blocks, cookware, and pipes. ✔ **Magnets**: Iron and its alloys are essential for making strong permanent magnets and electromagnets.'
   },
-
   {
     name: 'Cobalt',
     symbol: 'Co',
@@ -512,19 +511,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 58.933,
     electronConfiguration: '[Ar] 3d⁷ 4s²',
     electronShells: [2, 8, 15, 2],
-    history: 'Discovered by Georg Brandt in 1735.',
-    summary: 'Cobalt is a hard, lustrous, silver-gray metal. It is a ferromagnetic transition metal.',
+    history: 'Cobalt compounds have been used for centuries to create a deep blue color in glass and ceramics (cobalt blue). The metal was first isolated in 1735 by Swedish chemist **Georg Brandt**, who showed that the blue color came from this new metal, not bismuth as was previously thought.',
+    summary: 'Cobalt is a hard, lustrous, silvery-blue metal. It is ferromagnetic, meaning it can be magnetized. It is known for its durability, hardness, and resistance to high temperatures.',
     imageId: 'element-cobalt',
     category: 'transition-metal',
     period: 4,
     group: 9,
-    occurrence: 'Found in minerals like cobaltite and erythrite, often associated with nickel and copper ores.',
-    extraction: 'Usually a by-product of nickel and copper mining.',
-    reactions: 'Stable in air and unaffected by water.',
-    nuclear: 'Cobalt-60 is a powerful gamma-ray source used in radiotherapy, sterilization of medical equipment, and industrial radiography.',
-    commercialUse: 'Used in high-strength, high-temperature alloys (superalloys) for jet engines. Used in magnets and in lithium-ion battery cathodes. Cobalt salts are used to produce blue pigments.'
+    occurrence: 'Not found as a free metal. It is found in minerals like cobaltite and erythrite, but is most often recovered as a byproduct of **copper and nickel mining**. The Democratic Republic of Congo is by far the world\'s largest producer.',
+    extraction: 'Separated from copper and nickel ores through complex refining processes involving roasting and leaching.',
+    reactions: 'Relatively unreactive. It is stable in air and does not react with water. It is slowly attacked by most acids.',
+    nuclear: '**Cobalt-60** is a very important man-made radioactive isotope. It is a powerful **gamma ray source** used in radiotherapy to treat cancer, for sterilizing medical equipment, and for industrial radiography to inspect welds and parts for flaws.',
+    commercialUse: '✔ **Batteries**: A critical component in the cathodes of **lithium-ion rechargeable batteries** used in smartphones, laptops, and electric vehicles. ✔ **Superalloys**: Used to make high-performance alloys that retain their strength at very high temperatures. These are used in jet engine turbines and gas turbines. ✔ **Magnets**: Used in some types of strong, permanent magnets (Alnico, Samarium-Cobalt). ✔ **Pigments**: Its compounds are used to produce brilliant and permanent blue colors in paint, glass, and ceramics.'
   },
-
   {
     name: 'Nickel',
     symbol: 'Ni',
@@ -532,19 +530,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 58.693,
     electronConfiguration: '[Ar] 3d⁸ 4s²',
     electronShells: [2, 8, 16, 2],
-    history: 'Discovered by Axel Fredrik Cronstedt in 1751.',
-    summary: 'Nickel is a silvery-white lustrous metal with a slight golden tinge. It is hard, ductile, and a fair conductor of heat and electricity.',
+    history: 'Discovered in 1751 by Swedish chemist **Axel Fredrik Cronstedt**. He was trying to extract copper from an ore but instead produced a silvery-white metal he called nickel, from the German *Kupfernickel* ("devil\'s copper"), because miners believed the ore was cursed for not yielding copper.',
+    summary: 'Nickel is a silvery-white metal with a slight golden tinge. It is hard, ductile, and known for its excellent resistance to corrosion and high temperatures.',
     imageId: 'element-nickel',
     category: 'transition-metal',
     period: 4,
     group: 10,
-    occurrence: 'Found in iron meteorites and in ores such as pentlandite and garnierite.',
-    extraction: 'Extracted from its ores by roasting and reduction processes.',
-    reactions: 'Resistant to corrosion.',
-    nuclear: 'Used in alloys for nuclear reactor components.',
-    commercialUse: 'Mainly used to make stainless steel and other corrosion-resistant alloys. Also used for plating (nickel plating), in coins, and in rechargeable batteries.'
+    occurrence: 'Found in ores such as **pentlandite** and **garnierite**, and also in iron meteorites. The largest deposits are in Russia, Canada, and Australia.',
+    extraction: 'Extracted from its ores through roasting and reduction processes, similar to other metals. The final purification can be done using the **Mond process**, which produces very pure nickel.',
+    reactions: 'Very resistant to corrosion in air and water, which is why it is often used as a protective plating.',
+    nuclear: 'Used in certain alloys for nuclear reactor components due to its corrosion resistance.',
+    commercialUse: '✔ **Stainless Steel & Alloys**: The primary use (about 70%) is to make **stainless steel** and other nickel-based alloys. It adds strength, toughness, and superb corrosion resistance. ✔ **Plating**: Used for **nickel plating**, which provides a shiny, durable, and corrosion-resistant finish on everything from coins to bathroom fixtures. ✔ **Batteries**: A key component in **rechargeable batteries**, including nickel-cadmium (Ni-Cd) and nickel-metal hydride (Ni-MH) batteries. It is also used in some lithium-ion battery cathodes. ✔ **Coins**: The U.S. five-cent coin, the "nickel", is actually an alloy of 75% copper and 25% nickel.'
   },
-
   {
     name: 'Copper',
     symbol: 'Cu',
@@ -552,19 +549,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 63.546,
     electronConfiguration: '[Ar] 3d¹⁰ 4s¹',
     electronShells: [2, 8, 18, 1],
-    history: 'One of the first metals used by humans, with use dating back over 10,000 years.',
-    summary: 'Copper is a soft, malleable, and ductile metal with very high thermal and electrical conductivity. A freshly exposed surface of pure copper has a pinkish-orange color.',
+    history: 'Copper is one of the very first metals ever used by humans, with evidence of its use dating back over 10,000 years. The **Copper Age** and **Bronze Age** are named for it. Its symbol Cu comes from its Latin name, *cuprum*, which itself comes from *aes cyprium*, "metal of Cyprus," where the Romans mined it.',
+    summary: 'Copper is a reddish-orange metal known for its extremely high electrical and thermal conductivity. It is soft, malleable, and ductile. It is one of the few metals that has a natural color other than gray or silver.',
     imageId: 'element-copper',
     category: 'transition-metal',
     period: 4,
     group: 11,
-    occurrence: 'Can be found as a native metal. Also found in ores like chalcopyrite and malachite.',
-    extraction: 'Mined from open pits. Extracted from ores by smelting, leaching, and electrolysis.',
-    reactions: 'Slowly reacts with atmospheric oxygen to form a greenish layer of copper carbonate called verdigris.',
-    nuclear: 'Not a significant use in nuclear applications.',
-    commercialUse: 'Widely used in electrical wiring, plumbing, and roofing. Used to make alloys like brass (with zinc) and bronze (with tin). Essential nutrient for life.'
+    occurrence: 'Can be found in its pure, "native" form, but is mostly found in ores like **chalcopyrite**, bornite, and malachite. Major producers are Chile, Peru, China, and the United States.',
+    extraction: 'Mined from large open-pit mines. The ore is crushed and then concentrated. It is then smelted to produce impure copper, which is then purified using **electrolysis** (electrorefining) to get the very high purity copper needed for electrical applications.',
+    reactions: 'Relatively unreactive. It does not react with water, but it slowly reacts with oxygen in the air over time to form a greenish layer called a **patina** (like on the Statue of Liberty). This patina is a layer of copper carbonate that protects the metal underneath from further corrosion.',
+    nuclear: 'Not a significant use in nuclear applications, although it is used in particle accelerators for its conductivity.',
+    commercialUse: '✔ **Electrical Wiring**: The number one use of copper. Its excellent conductivity makes it the standard material for all types of electrical wiring in buildings, electronics, and motors. ✔ **Plumbing & Roofing**: Used for water pipes and roofing because it is corrosion-resistant and easy to work with. ✔ **Alloys**: Used to make important alloys. **Brass** (copper and zinc) is used for fittings and musical instruments. **Bronze** (copper and tin) is used for statues, bearings, and bells. ✔ **Coins**: Most coins are alloys of copper.'
   },
-
   {
     name: 'Zinc',
     symbol: 'Zn',
@@ -572,17 +568,17 @@ export const elements: ElementInfo[] = [
     atomicMass: 65.38,
     electronConfiguration: '[Ar] 3d¹⁰ 4s²',
     electronShells: [2, 8, 18, 2],
-    history: 'Recognized as a metal in India by 1300 AD. Rediscovered in Europe by Andreas Sigismund Marggraf in 1746.',
-    summary: 'Zinc is a bluish-white, lustrous, diamagnetic metal. It is brittle at ambient temperatures but becomes malleable between 100 and 150 °C.',
+    history: 'Zinc alloys like brass have been used since ancient times, but the pure metal was not widely produced until the 12th century in India. It was rediscovered in Europe in 1746 by German chemist **Andreas Marggraf**.',
+    summary: 'Zinc is a bluish-white, brittle metal at room temperature. Its most important property is its excellent resistance to corrosion, especially when used as a coating on steel.',
     imageId: 'element-zinc',
     category: 'transition-metal',
     period: 4,
     group: 12,
-    occurrence: 'Main ore is sphalerite (zinc sulfide).',
-    extraction: 'Ore is roasted to form zinc oxide, which is then either smelted with carbon or leached with sulfuric acid and electrolyzed.',
-    reactions: 'Reacts with acids and alkalis.',
-    nuclear: 'Zinc-65 is used as a tracer to study wear in machinery.',
-    commercialUse: 'Main use is for galvanizing steel to protect it from rust. Used to make alloys like brass. Zinc oxide is used in rubber and as a sunscreen. Essential nutrient for life.'
+    occurrence: 'The most important zinc ore is **sphalerite** (zinc sulfide). Major mining areas are in China, Australia, and Peru.',
+    extraction: 'The sphalerite ore is first roasted in air to convert it to zinc oxide. The zinc is then extracted either by heating with carbon (smelting) or by leaching the oxide with sulfuric acid and then using electrolysis to plate out the pure zinc.',
+    reactions: 'Fairly reactive. It reacts with acids to produce hydrogen gas. In air, it forms a thin, tough layer of zinc oxide that protects it from further corrosion. This is key to its main use.',
+    nuclear: 'Zinc-65 is a radioactive isotope used as a tracer to study wear and tear in machinery and in biomedical research.',
+    commercialUse: '✔ **Galvanizing Steel**: This is the main use of zinc (over 50%). **Galvanizing** is the process of coating iron or steel with a thin layer of zinc to protect it from rust. The zinc acts as a sacrificial anode; it corrodes first, protecting the steel underneath. It is used on car bodies, street light posts, and guard rails. ✔ **Alloys**: Used to make **brass** (with copper) and in die-casting alloys. ✔ **Batteries**: Zinc is the anode in standard alkaline and zinc-carbon batteries. ✔ **Health**: Zinc is an essential nutrient for human health, important for the immune system and metabolism. Zinc oxide is used as a sunscreen and in skin ointments.'
   },
 
   {
@@ -2332,3 +2328,4 @@ export const experiments: Experiment[] = [
     
 
     
+
