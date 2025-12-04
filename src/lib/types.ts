@@ -8,6 +8,7 @@ export type ElementInfo = {
   history: string;
   summary: string;
   imageId: string;
+  relatedImageIds?: string[];
   category: 'noble-gas' | 'alkali-metal' | 'alkaline-earth-metal' | 'diatomic-nonmetal' | 'polyatomic-nonmetal' | 'actinide' | 'lanthanide' | 'transition-metal' | 'post-transition-metal' | 'metalloid' | 'unknown';
   period: number;
   group: number;

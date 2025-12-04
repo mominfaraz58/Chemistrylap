@@ -12,14 +12,15 @@ export const elements: ElementInfo[] = [
     history: 'Discovered by Henry Cavendish in 1766, who called it "inflammable air". Antoine Lavoisier later named it Hydrogen, from Greek for "water-former".',
     summary: 'Hydrogen is the lightest element and the most abundant chemical substance in the universe, constituting roughly 75% of all baryonic mass. On Earth, it is mostly found in water.',
     imageId: 'element-hydrogen',
+    relatedImageIds: ['hydrogen-stars', 'hydrogen-water', 'hydrogen-electrolysis', 'hydrogen-methane-reforming', 'haber-process', 'hydrogen-fuel-cell', 'hydrogen-rocket'],
     category: 'diatomic-nonmetal',
     period: 1,
     group: 1,
-    occurrence: "As the most abundant element in the universe, it's found in stars and gas giant planets. On Earth, it's found primarily in water (H₂O), organic compounds, and fossil fuels.",
-    extraction: "Primarily produced by steam reforming of natural gas. It can also be produced by electrolysis of water, where electricity splits water into hydrogen and oxygen.",
-    reactions: "Reacts exothermically with oxygen in the air to form water (2H₂ + O₂ → 2H₂O), a reaction famously used in rocket fuel. It also reacts with halogens to form hydrogen halides, like HCl.",
+    occurrence: "As the most abundant element in the universe, it's found in stars and gas giant planets. On Earth, it's found primarily in water (H₂O), organic compounds, and fossil fuels. As the most abundant element, Hydrogen is the main fuel for stars, including our Sun, through nuclear fusion. Giant clouds of hydrogen gas are stellar nurseries where new stars are born. On Earth, Hydrogen isn't found as a gas in the atmosphere. Instead, it's locked up in trillions of tons of water (H₂O).",
+    extraction: "Primarily produced by steam reforming of natural gas. It can also be produced by electrolysis of water, where electricity splits water into hydrogen and oxygen. The most common industrial method is steam-methane reforming, where natural gas (methane, CH₄) reacts with high-temperature steam to produce hydrogen, carbon monoxide, and carbon dioxide. A cleaner but more energy-intensive method is electrolysis, where electricity is used to split water into its constituent elements: hydrogen and oxygen. This is a key technology for \"green hydrogen\" if the electricity comes from renewable sources.",
+    reactions: "Reacts exothermically with oxygen in the air to form water (2H₂ + O₂ → 2H₂O), a reaction famously used in rocket fuel. It also reacts with halogens to form hydrogen halides, like HCl. The most famous reaction is its combustion with oxygen: 2H₂ + O₂ → 2H₂O. This highly exothermic reaction releases a large amount of energy, which is why it's used as a rocket fuel. It produces only water, making it a clean reaction.",
     nuclear: "Its isotope, Deuterium (²H), is a key component in nuclear fusion reactions. In stars, protons (Hydrogen nuclei) fuse to form Helium, releasing immense energy. This is the basis of a hydrogen bomb.",
-    commercialUse: "Used to produce ammonia for fertilizers (Haber process), to hydrogenate fats and oils, and as a clean-burning fuel in fuel cells. It is a major component of rocket fuel."
+    commercialUse: "Used to produce ammonia for fertilizers (Haber process), to hydrogenate fats and oils, and as a clean-burning fuel in fuel cells. It is a major component of rocket fuel. A primary use of hydrogen is in the Haber-Bosch process, where it's combined with nitrogen under high pressure and temperature to produce ammonia (NH₃). Ammonia is critical for making agricultural fertilizers. Hydrogen fuel cells combine hydrogen and oxygen to produce electricity, with water as the only byproduct. Liquid hydrogen is a powerful rocket fuel, reacting with oxygen to provide immense thrust."
   },
   {
     name: 'Helium',
@@ -50,14 +51,15 @@ export const elements: ElementInfo[] = [
     history: 'Discovered by Johan August Arfwedson in 1817 in a petalite ore. It was not isolated until 1821 by William Thomas Brande.',
     summary: 'Lithium is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element. It is highly reactive and flammable.',
     imageId: 'element-lithium',
+    relatedImageIds: ['lithium-brine-pool', 'lithium-ev'],
     category: 'alkali-metal',
     period: 2,
     group: 1,
-    occurrence: 'Does not occur as a free element. Found in minerals like spodumene and lepidolite, and in brine pools.',
+    occurrence: 'Does not occur as a free element. Found in minerals like spodumene and lepidolite, and in brine pools. Vast evaporation ponds in South America concentrate lithium from underground brine.',
     extraction: 'Extracted from hard rock mines or from brine water via evaporation and chemical processes.',
     reactions: 'Reacts vigorously with water to produce lithium hydroxide and hydrogen gas. Burns with a bright crimson flame.',
     nuclear: 'Used in nuclear fusion applications and as a coolant in some reactor designs.',
-    commercialUse: 'Crucial for rechargeable batteries (lithium-ion). Used in high-temperature lubricants, and as a medication to treat bipolar disorder.'
+    commercialUse: 'Crucial for rechargeable batteries (lithium-ion). Used in high-temperature lubricants, and as a medication to treat bipolar disorder. The electric vehicle revolution is heavily dependent on large lithium-ion battery packs.'
   },
   {
     name: 'Beryllium',
