@@ -20,6 +20,7 @@ const categoryColors: Record<string, string> = {
   'lanthanide': 'bg-indigo-200 text-indigo-800',
   'actinide': 'bg-pink-200 text-pink-800',
   'metalloid': 'bg-yellow-200 text-yellow-800',
+  'unknown': 'bg-gray-200 text-gray-800'
 };
 
 

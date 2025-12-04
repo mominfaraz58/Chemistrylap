@@ -63,13 +63,13 @@
     {
       "id": "element-oxygen",
       "description": "Image representing oxygen, like bubbles in water.",
-      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "oxygen bubbles"
     },
     {
       "id": "element-fluorine",
       "description": "Image of toothpaste, which contains fluoride.",
-      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "toothpaste brush"
     },
     {
@@ -81,79 +81,79 @@
     {
       "id": "element-sodium",
       "description": "Image of rock salt (halite).",
-      "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "rock salt"
     },
     {
       "id": "element-magnesium",
       "description": "Image of a magnesium fire starter sparking.",
-      "imageUrl": "https://images.unsplash.com/photo-1626783296839-7d5a7793d777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWduZXNpdW0lMjBzcGFya3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1626783296839-7d5a7793d777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWduZXNpdW0lMjBzcGFya3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "magnesium spark"
     },
     {
       "id": "element-aluminum",
       "description": "Image of aluminum cans.",
-      "imageUrl": "https://images.unsplash.com/photo-1701055941867-bde7149645d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGNhbnN8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1701055941867-bde7149645d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGNhbnN8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "aluminum cans"
     },
     {
       "id": "element-silicon",
       "description": "Image of a computer microprocessor chip.",
-      "imageUrl": "https://images.unsplash.com/photo-1540761352041-7d28666d4e37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wdXRlciUyMGNoaXB8ZW58MHx8fHwxNzY0NzQ5OTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540761352041-7d28666d4e37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wdXRlciUyMGNoaXB8ZW58MHx8fHwxNzY0NzQ5OTYzfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "computer chip"
     },
     {
       "id": "element-phosphorus",
       "description": "Image of a safety match igniting.",
-      "imageUrl": "https://images.unsplash.com/photo-1627876403281-b39ca8124c70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXRjaCUyMHN0aWNrfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627876403281-b39ca8124c70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXRjaCUyMHN0aWNrfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "match stick"
     },
     {
       "id": "element-sulfur",
       "description": "Image of yellow sulfur crystals near a volcano.",
-      "imageUrl": "https://images.unsplash.com/photo-1649774576282-f2ef3c48d278?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdWxmdXIlMjB2b2xjYW5vfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1649774576282-f2ef3c48d278?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdWxmdXIlMjB2b2xjYW5vfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sulfur volcano"
     },
     {
       "id": "element-chlorine",
       "description": "Image of a clear swimming pool.",
-      "imageUrl": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3dpbW1pbmclMjBwb29sfGVufDB8fHx8MTc2NDY5MjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3dpbW1pbmclMjBwb29sfGVufDB8fHx8MTc2NDY5MjI3NHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "swimming pool"
     },
     {
       "id": "element-argon",
       "description": "Image of a welder using an argon shield.",
-      "imageUrl": "https://images.unsplash.com/photo-1533578733369-7219f1c25560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWxkZXIlMjB3b3JraW5nfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1533578733369-7219f1c25560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWxkZXIlMjB3b3JraW5nfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "welder working"
     },
     {
       "id": "element-potassium",
       "description": "Image of a bunch of bananas, a food high in potassium.",
-      "imageUrl": "https://images.unsplash.com/photo-1556011281-39247e134551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5hbmFzJTIwZnJ1aXR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1556011281-39247e134551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5hbmFzJTIwZnJ1aXR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bananas fruit"
     },
     {
       "id": "element-calcium",
       "description": "Image of a calcium-based mineral or structure.",
-      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "calcium mineral"
     },
     {
       "id": "element-scandium",
       "description": "Image of a high-performance bicycle frame.",
-      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "bicycle frame"
     },
     {
       "id": "element-titanium",
       "description": "Image of a jet engine, which uses titanium alloys.",
-      "imageUrl": "https://images.unsplash.com/photo-1653937269765-1d848aad3cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amV0JTIwZW5naW5lfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653937269765-1d848aad3cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amV0JTIwZW5naW5lfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "jet engine"
     },
     {
       "id": "element-vanadium",
       "description": "Image of steel construction beams.",
-      "imageUrl": "https://images.unsplash.com/photo-1651611790023-53bd5b6fb59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2NDc4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651611790023-53bd5b6fb59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2NDc4MjU5MXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "steel beams"
     },
     {
@@ -165,13 +165,13 @@
     {
       "id": "element-manganese",
       "description": "Image of raw steel being produced.",
-      "imageUrl": "https://images.unsplash.com/photo-1697281435920-96ae28dbee14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMHByb2R1Y3Rpb258ZW58MHx8fHwxNzY0ODA1ODk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1697281435920-96ae28dbee14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMHByb2R1Y3Rpb258ZW58MHx8fHwxNzY0ODA1ODk0fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "steel production"
     },
     {
       "id": "element-iron",
       "description": "Image of a blacksmith working with iron.",
-      "imageUrl": "https://images.unsplash.com/photo-1671596638116-ec2feb09c74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibGFja3NtaXRoJTIwaXJvbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1671596638116-ec2feb09c74d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibGFja3NtaXRoJTIwaXJvbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "blacksmith iron"
     },
     {
@@ -237,13 +237,13 @@
     {
       "id": "element-rubidium",
       "description": "Conceptual image of Rubidium atom.",
-      "imageUrl": "https://images.unsplash.com/photo-1745237497721-5e6c13a171ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhdG9tJTIwc2NpZW5jZXxlbnwwfHx8fDE3NjQ3NTI4MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1745237497721-5e6c13a171ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhdG9tJTIwc2NpZW5jZXxlbnwwfHx8fDE3NjQ3NTI4MjV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "atom science"
     },
     {
       "id": "element-strontium",
       "description": "Image of red fireworks, colored by strontium.",
-      "imageUrl": "https://images.unsplash.com/photo-1533294264383-a48922575510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBmaXJld29ya3N8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1533294264383-a48922575510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBmaXJld29ya3N8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "red fireworks"
     },
     {
@@ -261,13 +261,13 @@
     {
       "id": "element-niobium",
       "description": "Image of a superconducting magnet, as used in MRI machines.",
-      "imageUrl": "https://images.unsplash.com/photo-1627964434624-95a3b9015949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtcmklMjBtYWNoaW5lfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627964434624-95a3b9015949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtcmklMjBtYWNoaW5lfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mri machine"
     },
     {
       "id": "element-molybdenum",
       "description": "Image of high-strength steel alloy parts.",
-      "imageUrl": "https://images.unsplash.com/photo-1652541342420-5339c0180330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdGVlbCUyMHBhcnRzfGVufDB8fHx8MTc2NDgwODYwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1652541342420-5339c0180330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdGVlbCUyMHBhcnRzfGVufDB8fHx8MTc2NDgwODYwNHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "steel parts"
     },
     {
@@ -285,7 +285,7 @@
     {
       "id": "element-rhodium",
       "description": "Image of a car's catalytic converter.",
-      "imageUrl": "https://images.unsplash.com/photo-1725916631310-4d7cdf815079?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXRhbHl0aWMlMjBjb252ZXJ0ZXJ8ZW58MHx8fHwxNzY0ODA4NjA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1725916631310-4d7cdf815079?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXRhbHl0aWMlMjBjb252ZXJ0ZXJ8ZW58MHx8fHwxNzY0ODA4NjA0fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "catalytic converter"
     },
     {
@@ -303,7 +303,7 @@
     {
       "id": "element-cadmium",
       "description": "Image of old nickel-cadmium batteries.",
-      "imageUrl": "https://images.unsplash.com/photo-1739124794957-4667b8b74894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWNoYXJnZWFibGUlMjBiYXR0ZXJpZXN8ZW58MHx8fHwxNzY0ODA4NjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1739124794957-4667b8b74894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWNoYXJnZWFibGUlMjBiYXR0ZXJpZXN8ZW58MHx8fHwxNzY0ODA4NjA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "rechargeable batteries"
     },
     {
@@ -321,7 +321,7 @@
     {
       "id": "element-antimony",
       "description": "Image of a lead-acid car battery's internal plates.",
-      "imageUrl": "https://images.unsplash.com/photo-1606577924006-27d39b132ae2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXIlMjBiYXR0ZXJ5fGVufDB8fHx8MTc2NDc5MDg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1606577924006-27d39b132ae2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXIlMjBiYXR0ZXJ5fGVufDB8fHx8MTc2NDc5MDg5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "car battery"
     },
     {
@@ -419,6 +419,378 @@
       "description": "A diagram or representation of the Haber-Bosch process for producing ammonia.",
       "imageUrl": "https://images.unsplash.com/photo-1581093582415-99881a38a7c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYWJvcmF0b3J5JTIwZGlhZ3JhbXxlbnwwfHx8fDE3NjQ4MDYxODF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lab diagram"
+    },
+    {
+      "id": "element-cesium",
+      "description": "Image of an atomic clock.",
+      "imageUrl": "https://images.unsplash.com/photo-1669767834094-ca3d1c8ba052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9taWMlMjBjbG9ja3xlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "atomic clock"
+    },
+    {
+      "id": "element-barium",
+      "description": "Image of a green firework explosion.",
+      "imageUrl": "https://images.unsplash.com/photo-1567979100023-8ffc1e8b4ac1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmVlbiUyMGZpcmV3b3JrfGVufDB8fHx8MTc2NDgwOTY2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green firework"
+    },
+    {
+      "id": "element-lanthanum",
+      "description": "Image of a high-quality camera lens.",
+      "imageUrl": "https://images.unsplash.com/photo-1720958371916-03809cae5cc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FtZXJhJTIwbGVuc3xlbnwwfHx8fDE3NjQ3NDgwMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera lens"
+    },
+    {
+      "id": "element-cerium",
+      "description": "Image of a flint sparking on steel.",
+      "imageUrl": "https://images.unsplash.com/photo-1746853772417-cd0d5025f4a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbGludCUyMHNwYXJrfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flint spark"
+    },
+    {
+      "id": "element-praseodymium",
+      "description": "Image of a jet engine turbine.",
+      "imageUrl": "https://images.unsplash.com/photo-1698655180498-1abb92536648?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXQlMjB0dXJiaW5lfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jet turbine"
+    },
+    {
+      "id": "element-neodymium",
+      "description": "Image of powerful neodymium magnets.",
+      "imageUrl": "https://images.unsplash.com/photo-1683114010575-3ead4403180e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuZW9keW1pdW0lMjBtYWduZXRzfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neodymium magnets"
+    },
+    {
+      "id": "element-promethium",
+      "description": "Conceptual image of a pacemaker.",
+      "imageUrl": "https://images.unsplash.com/photo-1543121955-8dfb9e9e255f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFydCUyMHBhY2VtYWtlcnxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heart pacemaker"
+    },
+    {
+      "id": "element-samarium",
+      "description": "Image of high-performance electric motor.",
+      "imageUrl": "https://images.unsplash.com/photo-1555941911-2c0c77a44ea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMG1vdG9yfGVufDB8fHx8MTc2NDc3NDU1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric motor"
+    },
+    {
+      "id": "element-europium",
+      "description": "Image of a Euro banknote under UV light.",
+      "imageUrl": "https://images.unsplash.com/photo-1736338900028-ad724ebd84ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxldXJvJTIwYmFua25vdGV8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "euro banknote"
+    },
+    {
+      "id": "element-gadolinium",
+      "description": "Image of an MRI scan of a brain.",
+      "imageUrl": "https://images.unsplash.com/photo-1666214282459-c7dff167ecc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtcmklMjBzY2FufGVufDB8fHx8MTc2NDc4MzIzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mri scan"
+    },
+    {
+      "id": "element-terbium",
+      "description": "Image of a compact fluorescent light bulb.",
+      "imageUrl": "https://images.unsplash.com/photo-1675853667638-7eed3dada621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmbHVvcmVzY2VudCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fluorescent bulb"
+    },
+    {
+      "id": "element-dysprosium",
+      "description": "Image of an electric car motor.",
+      "imageUrl": "https://images.unsplash.com/photo-1563456019498-843e11bdaae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlY3RyaWMlMjBtb3RvcnxlbnwwfHx8fDE3NjQ3NzQ1NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric motor"
+    },
+    {
+      "id": "element-holmium",
+      "description": "Image of a surgical laser in use.",
+      "imageUrl": "https://images.unsplash.com/photo-1640861774479-cd6453479851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXJnaWNhbCUyMGxhc2VyfGVufDB8fHx8MTc2NDgwOTY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surgical laser"
+    },
+    {
+      "id": "element-erbium",
+      "description": "Image of fiber optic strands glowing.",
+      "imageUrl": "https://images.unsplash.com/photo-1624965439943-09e0238644e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaWJlciUyMG9wdGljc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fiber optics"
+    },
+    {
+      "id": "element-thulium",
+      "description": "Image of a portable X-ray device.",
+      "imageUrl": "https://images.unsplash.com/photo-1739742465631-7fc17a556344?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwb3J0YWJsZSUyMHhyYXl8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portable xray"
+    },
+    {
+      "id": "element-ytterbium",
+      "description": "Image of stainless steel parts.",
+      "imageUrl": "https://images.unsplash.com/photo-1513828646384-e4d8ec30d2bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdGFpbmxlc3MlMjBzdGVlbHxlbnwwfHx8fDE3NjQ3NTkyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stainless steel"
+    },
+    {
+      "id": "element-lutetium",
+      "description": "Image of a large oil refinery.",
+      "imageUrl": "https://images.unsplash.com/photo-1678984240126-70bcddd7a228?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvaWwlMjByZWZpbmVyeXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oil refinery"
+    },
+    {
+      "id": "element-hafnium",
+      "description": "Image of nuclear submarine.",
+      "imageUrl": "https://images.unsplash.com/photo-1707972917924-173c1916e0f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudWNsZWFyJTIwc3VibWFyaW5lfGVufDB8fHx8MTc2NDgwOTY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nuclear submarine"
+    },
+    {
+      "id": "element-tantalum",
+      "description": "Image of smartphone internal circuit board.",
+      "imageUrl": "https://images.unsplash.com/photo-1588829281045-f8621cda0122?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaG9uZSUyMGNpcmN1aXR8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone circuit"
+    },
+    {
+      "id": "element-tungsten",
+      "description": "Image of a glowing incandescent light bulb filament.",
+      "imageUrl": "https://images.unsplash.com/photo-1657345594348-d9972004de31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidWxiJTIwZmlsYW1lbnR8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bulb filament"
+    },
+    {
+      "id": "element-rhenium",
+      "description": "Image of a jet engine turbine blade.",
+      "imageUrl": "https://images.unsplash.com/photo-1628341036401-f4b097e496ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0dXJiaW5lJTIwYmxhZGV8ZW58MHx8fHwxNzY0ODA5NjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "turbine blade"
+    },
+    {
+      "id": "element-osmium",
+      "description": "Image of a classic fountain pen nib.",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3VudGFpbiUyMHBlbnxlbnwwfHx8fDE3NjQ2OTQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fountain pen"
+    },
+    {
+      "id": "element-iridium",
+      "description": "Image of a high-performance spark plug.",
+      "imageUrl": "https://images.unsplash.com/photo-1762264520754-2eb8f7798318?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcGFyayUyMHBsdWd8ZW58MHx8fHwxNzY0NzU4NDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spark plug"
+    },
+    {
+      "id": "element-platinum",
+      "description": "Image of platinum jewelry.",
+      "imageUrl": "https://images.unsplash.com/photo-1761115138039-ee9c0a42a843?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxhdGludW0lMjBqZXdlbHJ5fGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "platinum jewelry"
+    },
+    {
+      "id": "element-gold",
+      "description": "Image of gold bars.",
+      "imageUrl": "https://images.unsplash.com/photo-1718752773283-de1f92513671?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnb2xkJTIwYmFyc3xlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold bars"
+    },
+    {
+      "id": "element-mercury",
+      "description": "Image of a mercury thermometer.",
+      "imageUrl": "https://images.unsplash.com/photo-1695048441307-d081dbd2b5a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZXJjdXJ5JTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mercury thermometer"
+    },
+    {
+      "id": "element-thallium",
+      "description": "Image of a medical heart scan.",
+      "imageUrl": "https://images.unsplash.com/photo-1630531210843-d6f343ad1f90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFydCUyMHNjYW58ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heart scan"
+    },
+    {
+      "id": "element-lead",
+      "description": "Image of lead-acid car battery.",
+      "imageUrl": "https://images.unsplash.com/photo-1676337167752-2062c6ca7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjBiYXR0ZXJ5fGVufDB8fHx8MTc2NDc5MDg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car battery"
+    },
+    {
+      "id": "element-bismuth",
+      "description": "Image of a crystallized bismuth specimen.",
+      "imageUrl": "https://images.unsplash.com/photo-1743448111530-3654e7b66f26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiaXNtdXRoJTIwY3J5c3RhbHxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bismuth crystal"
+    },
+    {
+      "id": "element-polonium",
+      "description": "Image of a static elimination brush.",
+      "imageUrl": "https://images.unsplash.com/photo-1718916913219-0ebc462f91f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGF0aWMlMjBicnVzaHxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "static brush"
+    },
+    {
+      "id": "element-astatine",
+      "description": "Conceptual image of targeted alpha therapy.",
+      "imageUrl": "https://picsum.photos/seed/at/600/400",
+      "imageHint": "alpha therapy"
+    },
+    {
+      "id": "element-radon",
+      "description": "Image of a home radon test kit.",
+      "imageUrl": "https://images.unsplash.com/photo-1629601225652-2a3dda211208?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyYWRvbiUyMHRlc3R8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "radon test"
+    },
+    {
+      "id": "element-francium",
+      "description": "Conceptual image of francium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1672398542528-0c8ec2ac11f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcmFuY2l1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "francium atom"
+    },
+    {
+      "id": "element-radium",
+      "description": "Image of a vintage watch with glowing radium dials.",
+      "imageUrl": "https://images.unsplash.com/photo-1720129449102-70827edf03b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyYWRpdW0lMjB3YXRjaHxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "radium watch"
+    },
+    {
+      "id": "element-actinium",
+      "description": "Conceptual image of actinium atom glowing blue.",
+      "imageUrl": "https://images.unsplash.com/photo-1654573819091-36b008c523a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3Rpbml1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "actinium atom"
+    },
+    {
+      "id": "element-thorium",
+      "description": "Image of a glowing gas mantle lantern.",
+      "imageUrl": "https://images.unsplash.com/photo-1713981172271-3ac9d041ea1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnYXMlMjBsYW50ZXJufGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gas lantern"
+    },
+    {
+      "id": "element-protactinium",
+      "description": "Conceptual image of protactinium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1693237396552-91b5d6a9cd2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm90YWN0aW5pdW0lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "protactinium atom"
+    },
+    {
+      "id": "element-neptunium",
+      "description": "Image of a neutron detection instrument.",
+      "imageUrl": "https://images.unsplash.com/photo-1739462710457-91a43258a812?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuZXV0cm9uJTIwZGV0ZWN0b3J8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neutron detector"
+    },
+    {
+      "id": "element-americium",
+      "description": "Image of the inside of a smoke detector.",
+      "imageUrl": "https://images.unsplash.com/photo-1689307177495-fea6058b7366?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbW9rZSUyMGRldGVjdG9yfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smoke detector"
+    },
+    {
+      "id": "element-curium",
+      "description": "Image of the Mars Rover.",
+      "imageUrl": "https://images.unsplash.com/photo-1573588028698-f4759befb09a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXJzJTIwcm92ZXJ8ZW58MHx8fHwxNzY0NzgxNDE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mars rover"
+    },
+    {
+      "id": "element-berkelium",
+      "description": "Conceptual image of berkelium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1693237396552-91b5d6a9cd2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZXJrZWxpdW0lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "berkelium atom"
+    },
+    {
+      "id": "element-californium",
+      "description": "Image of a portable neutron scanner.",
+      "imageUrl": "https://images.unsplash.com/photo-1648808677837-f7bdee5d8611?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuZXV0cm9uJTIwc2Nhbm5lcnxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neutron scanner"
+    },
+    {
+      "id": "element-einsteinium",
+      "description": "Image of a hydrogen bomb explosion.",
+      "imageUrl": "https://images.unsplash.com/photo-1747901717611-f5038b43044d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoeWRyb2dlbiUyMGJvbWJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hydrogen bomb"
+    },
+    {
+      "id": "element-fermium",
+      "description": "Conceptual image of fermium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1635819335758-304866e30d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmZXJtaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fermium atom"
+    },
+    {
+      "id": "element-mendelevium",
+      "description": "Conceptual image of mendelevium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1636969350231-72efc8748e66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZW5kZWxldml1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mendelevium atom"
+    },
+    {
+      "id": "element-nobelium",
+      "description": "Conceptual image of nobelium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1693375172252-300abc4efdaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bm9iZWxpdW0lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nobelium atom"
+    },
+    {
+      "id": "element-lawrencium",
+      "description": "Conceptual image of lawrencium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1674897506953-2b586496c53c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYXdyZW5jaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lawrencium atom"
+    },
+    {
+      "id": "element-rutherfordium",
+      "description": "Image of a particle accelerator.",
+      "imageUrl": "https://images.unsplash.com/photo-1677108170350-468b8f32ab82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXJ0aWNsZSUyMGFjY2VsZXJhdG9yfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "particle accelerator"
+    },
+    {
+      "id": "element-dubnium",
+      "description": "Conceptual image of dubnium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1621435410075-d7e1cf8de990?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkdWJuaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dubnium atom"
+    },
+    {
+      "id": "element-seaborgium",
+      "description": "Conceptual image of seaborgium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1657244358898-d9e110504fd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2VhYm9yZ2l1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seaborgium atom"
+    },
+    {
+      "id": "element-bohrium",
+      "description": "Conceptual image of bohrium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1636969350238-a678edbbbb67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxib2hyaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohrium atom"
+    },
+    {
+      "id": "element-hassium",
+      "description": "Conceptual image of hassium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1675044794030-f8f4f6cdd92c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXNzaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hassium atom"
+    },
+    {
+      "id": "element-meitnerium",
+      "description": "Conceptual image of meitnerium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1635819335758-304866e30d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWl0bmVyaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meitnerium atom"
+    },
+    {
+      "id": "element-darmstadtium",
+      "description": "Conceptual image of darmstadtium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1645839072940-bb2a4f189ed3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXJtc3RhZHRpdW0lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "darmstadtium atom"
+    },
+    {
+      "id": "element-roentgenium",
+      "description": "Conceptual image of roentgenium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1645839072940-bb2a4f189ed3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb2VudGdlbml1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roentgenium atom"
+    },
+    {
+      "id": "element-copernicium",
+      "description": "Conceptual image of copernicium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1635819335758-304866e30d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3Blcm5pY2l1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "copernicium atom"
+    },
+    {
+      "id": "element-nihonium",
+      "description": "Conceptual image of nihonium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1636969350238-a678edbbbb67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuaWhvbml1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nihonium atom"
+    },
+    {
+      "id": "element-flerovium",
+      "description": "Conceptual image of flerovium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1621435410075-d7e1cf8de990?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmbGVyb3ZpdW0lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flerovium atom"
+    },
+    {
+      "id": "element-moscovium",
+      "description": "Conceptual image of moscovium atom.",
+      "imageUrl": "https://picsum.photos/seed/mc/600/400",
+      "imageHint": "moscovium atom"
+    },
+    {
+      "id": "element-livermorium",
+      "description": "Conceptual image of livermorium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1746420096722-650ce657a317?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXZlcm1vcml1bSUyMGF0b218ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "livermorium atom"
+    },
+    {
+      "id": "element-tennessine",
+      "description": "Conceptual image of tennessine atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1636969350231-72efc8748e66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZW5uZXNzaW5lJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDk2NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tennessine atom"
+    },
+    {
+      "id": "element-oganesson",
+      "description": "Conceptual image of oganesson atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1719671749857-f843afa99c1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZ2FuZXNzb24lMjBhdG9tfGVufDB8fHx8MTc2NDgwOTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oganesson atom"
     }
   ]
 }
