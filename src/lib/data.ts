@@ -124,16 +124,16 @@ export const elements: ElementInfo[] = [
     electronConfiguration: '[He] 2s² 2p³',
     electronShells: [2, 5],
     history: 'Discovered by Scottish physician Daniel Rutherford in 1772.',
-    summary: 'Nitrogen is a colorless, odorless gas that makes up about 78% of the Earth\'s atmosphere. It is a common element in the universe, estimated at about seventh in total abundance in the Milky Way.',
+    summary: 'Nitrogen is a colorless, odorless gas that makes up about 78% of the Earth\'s atmosphere. In its diatomic form (N₂), it is very stable, but its compounds are essential for all living things.',
     imageId: 'element-nitrogen',
     category: 'diatomic-nonmetal',
     period: 2,
     group: 15,
-    occurrence: 'Makes up 78% of the air we breathe. It is a key component of amino acids, and therefore proteins, and nucleic acids (DNA and RNA).',
-    extraction: 'Obtained by fractional distillation of liquid air.',
-    reactions: 'Relatively unreactive as a diatomic gas (N₂) due to the strong triple bond. At high temperatures, it can react with oxygen to form nitrogen oxides.',
+    occurrence: 'The most abundant source of nitrogen is the Earth\'s atmosphere, which is 78% nitrogen gas (N₂). It is also a critical component of all living organisms, found in amino acids (the building blocks of proteins) and nucleic acids (DNA and RNA).',
+    extraction: 'Industrially, nitrogen is produced by the fractional distillation of liquid air. Air is cooled until it liquefies, then slowly warmed. Nitrogen has a lower boiling point (-195.8°C) than oxygen (-183°C), so it boils off first and is collected.',
+    reactions: 'Diatomic nitrogen (N₂) is very unreactive due to the strong triple bond between the two nitrogen atoms. However, at high temperatures and pressures, it can be forced to react. For example, in the Haber-Bosch process, it reacts with hydrogen to form ammonia (N₂ + 3H₂ → 2NH₃). It can also react with some active metals, like lithium and magnesium, at high temperatures to form metal nitrides (e.g., 6Li + N₂ → 2Li₃N).',
     nuclear: 'Nitrogen-14 is part of the CNO cycle in stars.',
-    commercialUse: 'Used to produce ammonia for fertilizers (Haber-Bosch process). Liquid nitrogen is a common cryogen. Nitrogen gas is used as an inert atmosphere for food packaging and in chemical manufacturing.'
+    commercialUse: 'The vast majority of nitrogen is used to produce ammonia for fertilizers. Liquid nitrogen is a widely used cryogen for freezing and preserving biological samples. Gaseous nitrogen provides an inert atmosphere for food packaging, electronics manufacturing, and to prevent explosions.'
   },
   {
     name: 'Oxygen',
