@@ -9,49 +9,67 @@
     {
       "id": "element-hydrogen",
       "description": "Conceptual image of Hydrogen atom.",
-      "imageUrl": "https://images.unsplash.com/photo-1709729934253-41a587c1e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9tJTIwZW5lcmd5fGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709729934253-41a587c1e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9tJTIwZW5lcmd5fGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "atom energy"
     },
     {
       "id": "element-helium",
       "description": "Image of colorful party balloons filled with helium.",
-      "imageUrl": "https://images.unsplash.com/photo-1646558583289-41e3c22a3e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWxsb29ucyUyMGhlbGl1bXxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646558583289-41e3c22a3e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWxsb29ucyUyMGhlbGl1bXxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "balloons helium"
     },
     {
       "id": "element-lithium",
       "description": "Image of a lithium-ion battery.",
-      "imageUrl": "https://images.unsplash.com/photo-1600428235269-c326df6361fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwYmF0dGVyeXxlbnwwfHx8fDE3NjQ3OTA4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600428235269-c326df6361fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwYmF0dGVyeXxlbnwwfHx8fDE3NjQ3OTA4OTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lithium battery"
     },
     {
       "id": "lithium-brine-pool",
       "description": "Vast evaporation ponds in South America concentrate lithium from underground brine.",
-      "imageUrl": "https://images.unsplash.com/photo-1574020115486-070f11927af5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwZXZhcG9yYXRpb258ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1574020115486-070f11927af5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwZXZhcG9yYXRpb258ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lithium evaporation"
     },
     {
       "id": "lithium-ev",
       "description": "The electric vehicle revolution is heavily dependent on large lithium-ion battery packs.",
-      "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbGVjdHJpYyUyMHZlaGljbGV8ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbGVjdHJpYyUyMHZlaGljbGV8ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "electric vehicle"
+    },
+    {
+      "id": "lithium-battery-pack",
+      "description": "A large battery pack for an electric vehicle, showing the many lithium-ion cells.",
+      "imageUrl": "https://images.unsplash.com/photo-1670322196746-e8c6ea72ab90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXR0ZXJ5JTIwcGFja3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "battery pack"
+    },
+    {
+      "id": "lithium-lubricant",
+      "description": "A tube of high-temperature lithium grease, used for automotive and industrial applications.",
+      "imageUrl": "https://images.unsplash.com/photo-1612800084275-abc28f0cbf13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXRoaXVtJTIwZ3JlYXNlfGVufDB8fHx8MTc2NDgyNDY0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lithium grease"
+    },
+    {
+      "id": "lithium-medication",
+      "description": "A prescription bottle of lithium carbonate pills, used to treat bipolar disorder.",
+      "imageUrl": "https://images.unsplash.com/photo-1740592754365-2117f5977528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXRoaXVtJTIwcGlsbHN8ZW58MHx8fHwxNzY0ODI0NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lithium pills"
     },
     {
       "id": "element-beryllium",
       "description": "Image of an emerald gemstone, which is a form of beryl.",
-      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyYWxkJTIwZ2Vtc3RvbmV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyYWxkJTIwZ2Vtc3RvbmV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "emerald gemstone"
     },
     {
       "id": "element-boron",
       "description": "Image of borosilicate glassware in a lab.",
-      "imageUrl": "https://images.unsplash.com/photo-1628864005140-7770b9b8e7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBnbGFzc3dhcmV8ZW58MHx8fHwxNzY0NjkzMzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1628864005140-7770b9b8e7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBnbGFzc3dhcmV8ZW58MHx8fHwxNzY0NjkzMzYyfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lab glassware"
     },
     {
       "id": "element-carbon",
       "description": "Image representing carbon forms like diamond or graphite.",
-      "imageUrl": "https://images.unsplash.com/photo-1764268976353-e4d1b51619de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1764268976353-e4d1b51619de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "diamond structure"
     },
     {
@@ -69,13 +87,13 @@
     {
       "id": "element-fluorine",
       "description": "Image of toothpaste, which contains fluoride.",
-      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "toothpaste brush"
     },
     {
       "id": "element-neon",
       "description": "Image of a colorful neon sign.",
-      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "neon sign"
     },
     {
@@ -83,6 +101,36 @@
       "description": "Image of rock salt (halite).",
       "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "rock salt"
+    },
+    {
+      "id": "sodium-halite",
+      "description": "A large chunk of halite, or rock salt, the most common mineral form of sodium chloride.",
+      "imageUrl": "https://images.unsplash.com/photo-1746889028671-74515b0d7f92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFsaXRlJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "halite mineral"
+    },
+    {
+      "id": "sodium-water-reaction",
+      "description": "A piece of sodium metal reacting vigorously with water, producing heat and flammable hydrogen gas.",
+      "imageUrl": "https://images.unsplash.com/photo-1732638345992-5011e43adbf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2RpdW0lMjByZWFjdGlvbnxlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sodium reaction"
+    },
+    {
+      "id": "sodium-streetlights",
+      "description": "High-pressure sodium vapor streetlights glowing with their characteristic yellow light.",
+      "imageUrl": "https://images.unsplash.com/photo-1719036723449-37680727c0e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29kaXVtJTIwc3RyZWV0bGlnaHR8ZW58MHx8fHwxNzY0ODI0NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sodium streetlight"
+    },
+    {
+      "id": "down-process-cell",
+      "description": "A diagram of a Downs cell, used for the industrial electrolysis of molten sodium chloride.",
+      "imageUrl": "https://images.unsplash.com/photo-1686419682201-615d232f1bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb3ducyUyMGNlbGx8ZW58MHx8fHwxNzY0ODI0NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "downs cell"
+    },
+    {
+      "id": "sodium-hydroxide",
+      "description": "Flakes of sodium hydroxide (caustic soda), a key industrial chemical made from the same process as sodium.",
+      "imageUrl": "https://images.unsplash.com/photo-1618513965492-badaf6cbdfed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2RpdW0lMjBoeWRyb3hpZGV8ZW58MHx8fHwxNzY0ODI0NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sodium hydroxide"
     },
     {
       "id": "element-magnesium",
@@ -119,6 +167,36 @@
       "description": "Image of a clear swimming pool.",
       "imageUrl": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3dpbW1pbmclMjBwb29sfGVufDB8fHx8MTc2NDY5MjI3NHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "swimming pool"
+    },
+    {
+      "id": "chlorine-gas",
+      "description": "A flask containing pale yellow-green chlorine gas.",
+      "imageUrl": "https://images.unsplash.com/photo-1597159059345-30248a18b087?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGxvcmluZSUyMGdhc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chlorine gas"
+    },
+    {
+      "id": "chlorine-brine-electrolysis",
+      "description": "Diagram of an industrial chlor-alkali process cell for producing chlorine from brine.",
+      "imageUrl": "https://images.unsplash.com/photo-1706458984118-f26619bb9e6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmluZSUyMGVsZWN0cm9seXNpc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brine electrolysis"
+    },
+    {
+      "id": "chlorine-pool",
+      "description": "A clear, clean swimming pool, sanitized with chlorine.",
+      "imageUrl": "https://images.unsplash.com/photo-1562016600-ece13e8ba570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzd2ltbWluZyUyMHBvb2x8ZW58MHx8fHwxNzY0ODI0NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "pvc-pipes",
+      "description": "An assortment of white PVC pipes, a plastic made using chlorine.",
+      "imageUrl": "https://images.unsplash.com/photo-1637595052654-3b4c1e80ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdmMlMjBwaXBlc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pvc pipes"
+    },
+    {
+      "id": "bleach-bottle",
+      "description": "A bottle of household bleach (sodium hypochlorite), a common chlorine product.",
+      "imageUrl": "https://images.unsplash.com/photo-1673482211560-01ce35700c24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxibGVhY2glMjBib3R0bGV8ZW58MHx8fHwxNzY0ODI0NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bleach bottle"
     },
     {
       "id": "element-argon",
@@ -575,6 +653,36 @@
       "description": "Image of a mercury thermometer.",
       "imageUrl": "https://images.unsplash.com/photo-1695048441307-d081dbd2b5a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZXJjdXJ5JTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mercury thermometer"
+    },
+    {
+      "id": "mercury-liquid",
+      "description": "A pool of liquid mercury metal, showing its unique fluid properties at room temperature.",
+      "imageUrl": "https://images.unsplash.com/photo-1739056238859-317dfe7ac0c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaXF1aWQlMjBtZXJjdXJ5fGVufDB8fHx8MTc2NDgyNDY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "liquid mercury"
+    },
+    {
+      "id": "cinnabar-ore",
+      "description": "The bright red mineral cinnabar (mercuric sulfide), the main source of mercury.",
+      "imageUrl": "https://picsum.photos/seed/hg-cinnabar/600/400",
+      "imageHint": "cinnabar ore"
+    },
+    {
+      "id": "mercury-thermometer-old",
+      "description": "An old glass thermometer containing a column of mercury, a once-common but now restricted use.",
+      "imageUrl": "https://images.unsplash.com/photo-1560977501-7cb367eccebe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZXJjdXJ5JTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mercury thermometer"
+    },
+    {
+      "id": "mercury-dental-amalgam",
+      "description": "A diagram showing a dental amalgam filling, which historically contained mercury.",
+      "imageUrl": "https://images.unsplash.com/photo-1648140918447-fcd67d84da53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW50YWwlMjBhbWFsZ2FtfGVufDB8fHx8MTc2NDgyNDY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental amalgam"
+    },
+    {
+      "id": "mercury-fluorescent-bulb",
+      "description": "A compact fluorescent light bulb, which contains a small amount of mercury vapor to produce light.",
+      "imageUrl": "https://images.unsplash.com/photo-1716845943769-5ea6af684582?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbHVvcmVzY2VudCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fluorescent bulb"
     },
     {
       "id": "element-thallium",
