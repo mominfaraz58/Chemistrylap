@@ -9,31 +9,31 @@
     {
       "id": "element-hydrogen",
       "description": "Conceptual image of Hydrogen atom.",
-      "imageUrl": "https://images.unsplash.com/photo-1709729934253-41a587c1e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9tJTIwZW5lcmd5fGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1709729934253-41a587c1e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdG9tJTIwZW5lcmd5fGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "atom energy"
     },
     {
       "id": "element-helium",
       "description": "Image of colorful party balloons filled with helium.",
-      "imageUrl": "https://images.unsplash.com/photo-1646558583289-41e3c22a3e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWxsb29ucyUyMGhlbGl1bXxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1646558583289-41e3c22a3e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWxsb29ucyUyMGhlbGl1bXxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "balloons helium"
     },
     {
       "id": "element-lithium",
       "description": "Image of a lithium-ion battery.",
-      "imageUrl": "https://images.unsplash.com/photo-1600428235269-c326df6361fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwYmF0dGVyeXxlbnwwfHx8fDE3NjQ3OTA4OTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600428235269-c326df6361fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwYmF0dGVyeXxlbnwwfHx8fDE3NjQ3OTA4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lithium battery"
     },
     {
       "id": "lithium-brine-pool",
       "description": "Vast evaporation ponds in South America concentrate lithium from underground brine.",
-      "imageUrl": "https://images.unsplash.com/photo-1574020115486-070f11927af5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwZXZhcG9yYXRpb258ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1574020115486-070f11927af5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXRoaXVtJTIwZXZhcG9yYXRpb258ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lithium evaporation"
     },
     {
       "id": "lithium-ev",
       "description": "The electric vehicle revolution is heavily dependent on large lithium-ion battery packs.",
-      "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbGVjdHJpYyUyMHZlaGljbGV8ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbGVjdHJpYyUyMHZlaGljbGV8ZW58MHx8fHwxNzY0ODA2MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "electric vehicle"
     },
     {
@@ -57,49 +57,79 @@
     {
       "id": "element-beryllium",
       "description": "Image of an emerald gemstone, which is a form of beryl.",
-      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyYWxkJTIwZ2Vtc3RvbmV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1669867660200-810bd0921333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlbWVyYWxkJTIwZ2Vtc3RvbmV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "emerald gemstone"
+    },
+    {
+      "id": "beryllium-emerald",
+      "description": "A close-up of a brilliant green emerald, one of the most famous gemstones containing beryllium.",
+      "imageUrl": "https://images.unsplash.com/photo-1610216666675-0c710328b958?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbWVyYWxkJTIwZ2VtfGVufDB8fHx8MTc2NTM0NjA5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emerald gem"
+    },
+    {
+      "id": "beryllium-satellite",
+      "description": "A satellite in orbit, featuring components made from lightweight beryllium alloys.",
+      "imageUrl": "https://images.unsplash.com/photo-1614728263952-84ea256ec677?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYXRlbGxpdGUlMjBpbiUyMG9yYml0fGVufDB8fHx8MTc2NTM0NjA5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "satellite orbit"
+    },
+    {
+      "id": "beryllium-xray",
+      "description": "An X-ray machine, which uses beryllium for its windows because it's transparent to X-rays.",
+      "imageUrl": "https://images.unsplash.com/photo-1530497610245-0265c263c2b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx4cmF5JTIwbWFjaGluZXxlbnwwfHx8fDE3NjUzNDYwOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "xray machine"
+    },
+    {
+      "id": "beryllium-connectors",
+      "description": "Close-up of high-performance electrical connectors, which can be made from copper-beryllium alloys.",
+      "imageUrl": "https://images.unsplash.com/photo-1543288984-699d79914f68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbGVjdHJpY2FsJTIwY29ubmVjdG9yc3xlbnwwfHx8fDE3NjUzNDYwOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electrical connectors"
+    },
+    {
+      "id": "beryllium-reactor",
+      "description": "The interior of a nuclear reactor, where beryllium can be used as a neutron reflector.",
+      "imageUrl": "https://images.unsplash.com/photo-1617393452473-195c478a58a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudWNsZWFyJTIwcmVhY3RvciUyMGNvcmV8ZW58MHx8fHwxNzY1MzQ2MDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nuclear reactor"
     },
     {
       "id": "element-boron",
       "description": "Image of borosilicate glassware in a lab.",
-      "imageUrl": "https://images.unsplash.com/photo-1628864005140-7770b9b8e7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBnbGFzc3dhcmV8ZW58MHx8fHwxNzY0NjkzMzYyfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1628864005140-7770b9b8e7dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBnbGFzc3dhcmV8ZW58MHx8fHwxNzY0NjkzMzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lab glassware"
     },
     {
       "id": "element-carbon",
       "description": "Image representing carbon forms like diamond or graphite.",
-      "imageUrl": "https://images.unsplash.com/photo-1764268976353-e4d1b51619de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1764268976353-e4d1b51619de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "diamond structure"
     },
     {
       "id": "element-nitrogen",
       "description": "Image of liquid nitrogen creating fog.",
-      "imageUrl": "https://images.unsplash.com/photo-1712512343683-fbed95c89927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXF1aWQlMjBuaXRyb2dlbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1712512343683-fbed95c89927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXF1aWQlMjBuaXRyb2dlbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "liquid nitrogen"
     },
     {
       "id": "element-oxygen",
       "description": "Image representing oxygen, like bubbles in water.",
-      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "oxygen bubbles"
     },
     {
       "id": "element-fluorine",
       "description": "Image of toothpaste, which contains fluoride.",
-      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "toothpaste brush"
     },
     {
       "id": "element-neon",
       "description": "Image of a colorful neon sign.",
-      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "neon sign"
     },
     {
       "id": "element-sodium",
       "description": "Image of rock salt (halite).",
-      "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598960383214-1f7cd4da5da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9jayUyMHNhbHR8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "rock salt"
     },
     {
@@ -141,7 +171,7 @@
     {
       "id": "element-aluminum",
       "description": "Image of aluminum cans.",
-      "imageUrl": "https://images.unsplash.com/photo-1701055941867-bde7149645d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGNhbnN8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1701055941867-bde7149645d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbHVtaW51bSUyMGNhbnN8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "aluminum cans"
     },
     {
@@ -153,7 +183,7 @@
     {
       "id": "element-phosphorus",
       "description": "Image of a safety match igniting.",
-      "imageUrl": "https://images.unsplash.com/photo-1627876403281-b39ca8124c70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXRjaCUyMHN0aWNrfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627876403281-b39ca8124c70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXRjaCUyMHN0aWNrfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "match stick"
     },
     {
@@ -189,7 +219,7 @@
     {
       "id": "pvc-pipes",
       "description": "An assortment of white PVC pipes, a plastic made using chlorine.",
-      "imageUrl": "https://images.unsplash.com/photo-1637595052654-3b4c1e80ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdmMlMjBwaXBlc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1637595052654-3b4c1e80ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdmMlMjBwaXBlc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pvc pipes"
     },
     {
@@ -213,13 +243,13 @@
     {
       "id": "element-calcium",
       "description": "Image of a calcium-based mineral or structure.",
-      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "calcium mineral"
     },
     {
       "id": "element-scandium",
       "description": "Image of a high-performance bicycle frame.",
-      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bicycle frame"
     },
     {
@@ -231,7 +261,7 @@
     {
       "id": "element-vanadium",
       "description": "Image of steel construction beams.",
-      "imageUrl": "https://images.unsplash.com/photo-1651611790023-53bd5b6fb59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2NDc4MjU5MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1651611790023-53bd5b6fb59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2NDc4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "steel beams"
     },
     {
@@ -669,19 +699,19 @@
     {
       "id": "mercury-thermometer-old",
       "description": "An old glass thermometer containing a column of mercury, a once-common but now restricted use.",
-      "imageUrl": "https://images.unsplash.com/photo-1560977501-7cb367eccebe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZXJjdXJ5JTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1560977501-7cb367eccebe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZXJjdXJ5JTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mercury thermometer"
     },
     {
       "id": "mercury-dental-amalgam",
       "description": "A diagram showing a dental amalgam filling, which historically contained mercury.",
-      "imageUrl": "https://images.unsplash.com/photo-1648140918447-fcd67d84da53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW50YWwlMjBhbWFsZ2FtfGVufDB8fHx8MTc2NDgyNDY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648140918447-fcd67d84da53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW50YWwlMjBhbWFsZ2FtfGVufDB8fHx8MTc2NDgyNDY0NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dental amalgam"
     },
     {
       "id": "mercury-fluorescent-bulb",
       "description": "A compact fluorescent light bulb, which contains a small amount of mercury vapor to produce light.",
-      "imageUrl": "https://images.unsplash.com/photo-1716845943769-5ea6af684582?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbHVvcmVzY2VudCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1716845943769-5ea6af684582?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbHVvcmVzY2VudCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODA5NjYxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "fluorescent bulb"
     },
     {
