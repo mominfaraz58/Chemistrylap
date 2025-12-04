@@ -159,7 +159,7 @@
     {
       "id": "element-chromium",
       "description": "Image of a chrome-plated car part.",
-      "imageUrl": "https://images.unsplash.com/photo-1658479025911-964f0a29cd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaHJvbWUlMjBjYXJ8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1658479025911-964f0a29cd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaHJvbWUlMjBjYXJ8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "chrome car"
     },
     {
@@ -177,139 +177,247 @@
     {
       "id": "element-cobalt",
       "description": "Image of a vibrant blue cobalt glass.",
-      "imageUrl": "https://images.unsplash.com/photo-1573309069683-f061f3a42ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2JhbHQlMjBnbGFzc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1573309069683-f061f3a42ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb2JhbHQlMjBnbGFzc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "cobalt glass"
     },
     {
       "id": "element-nickel",
       "description": "Image of US nickel coins.",
-      "imageUrl": "https://images.unsplash.com/photo-1560463274-61996154e7af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuaWNrZWwlMjBjb2luc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1560463274-61996154e7af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuaWNrZWwlMjBjb2luc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "nickel coins"
     },
     {
       "id": "element-copper",
       "description": "Image of copper wiring.",
-      "imageUrl": "https://images.unsplash.com/photo-1648020265916-7d1d3a183a4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3BwZXIlMjB3aXJpbmd8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648020265916-7d1d3a183a4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3BwZXIlMjB3aXJpbmd8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "copper wiring"
     },
     {
       "id": "element-zinc",
       "description": "Image of a galvanized steel fence.",
-      "imageUrl": "https://images.unsplash.com/photo-1519746832472-ce01993db1cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYWx2YW5pemVkJTIwZmVuY2V8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1519746832472-ce01993db1cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYWx2YW5pemVkJTIwZmVuY2V8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "galvanized fence"
     },
     {
       "id": "element-gallium",
       "description": "Image of liquid gallium metal melting.",
-      "imageUrl": "https://images.unsplash.com/photo-1550852826-5369a2d5e585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYWxsaXVtJTIwbWV0YWx8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1550852826-5369a2d5e585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYWxsaXVtJTIwbWV0YWx8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "gallium metal"
     },
     {
       "id": "element-germanium",
       "description": "Image of fiber optic cables.",
-      "imageUrl": "https://images.unsplash.com/photo-1517181875630-f72350452109?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWJlciUyMG9wdGljc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517181875630-f72350452109?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWJlciUyMG9wdGljc3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "fiber optics"
     },
     {
       "id": "element-arsenic",
       "description": "Image of pressure-treated wood.",
-      "imageUrl": "https://images.unsplash.com/photo-1713207051811-82d9e15c19fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cmVhdGVkJTIwd29vZHxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1713207051811-82d9e15c19fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cmVhdGVkJTIwd29vZHxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "treated wood"
     },
     {
       "id": "element-selenium",
       "description": "Image of stained glass, colored with selenium.",
-      "imageUrl": "https://images.unsplash.com/photo-1582221149334-9ed233ac15d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGFpbmVkJTIwZ2xhc3N8ZW58MHx8fHwxNzY0NzMwOTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582221149334-9ed233ac15d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGFpbmVkJTIwZ2xhc3N8ZW58MHx8fHwxNzY0NzMwOTQ4fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "stained glass"
     },
     {
       "id": "element-bromine",
       "description": "Image of a fire extinguisher, containing bromine compounds.",
-      "imageUrl": "https://images.unsplash.com/photo-1649836215936-41c76a724233?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXJlJTIwZXh0aW5ndWlzaGVyfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1649836215936-41c76a724233?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXJlJTIwZXh0aW5ndWlzaGVyfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "fire extinguisher"
     },
     {
       "id": "element-krypton",
       "description": "Image of a high-intensity krypton bulb.",
-      "imageUrl": "https://images.unsplash.com/photo-1513518647365-91830a8800b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWdodCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODAyNzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1513518647365-91830a8800b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWdodCUyMGJ1bGJ8ZW58MHx8fHwxNzY0ODAyNzI1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "light bulb"
+    },
+    {
+      "id": "element-rubidium",
+      "description": "Conceptual image of Rubidium atom.",
+      "imageUrl": "https://images.unsplash.com/photo-1745237497721-5e6c13a171ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhdG9tJTIwc2NpZW5jZXxlbnwwfHx8fDE3NjQ3NTI4MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "atom science"
+    },
+    {
+      "id": "element-strontium",
+      "description": "Image of red fireworks, colored by strontium.",
+      "imageUrl": "https://images.unsplash.com/photo-1533294264383-a48922575510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBmaXJld29ya3N8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red fireworks"
+    },
+    {
+      "id": "element-yttrium",
+      "description": "Image of a red LED light, which uses yttrium.",
+      "imageUrl": "https://images.unsplash.com/photo-1555512134-739f4e43f550?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWQlMjBsZWQlMjBsaWdodHxlbnwwfHx8fDE3NjUzMzYzODB8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "red light"
+    },
+    {
+      "id": "element-zirconium",
+      "description": "Image of a cubic zirconia gemstone.",
+      "imageUrl": "https://images.unsplash.com/photo-1588692928574-888a755c3a3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnZW1zdG9uZXxlbnwwfHx8fDE3NjUzMzYzODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "gemstone shiny"
+    },
+    {
+      "id": "element-niobium",
+      "description": "Image of a superconducting magnet, as used in MRI machines.",
+      "imageUrl": "https://images.unsplash.com/photo-1627964434624-95a3b9015949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtcmklMjBtYWNoaW5lfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mri machine"
+    },
+    {
+      "id": "element-molybdenum",
+      "description": "Image of high-strength steel alloy parts.",
+      "imageUrl": "https://images.unsplash.com/photo-1652541342420-5339c0180330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdGVlbCUyMHBhcnRzfGVufDB8fHx8MTc2NDgwODYwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel parts"
+    },
+    {
+      "id": "element-technetium",
+      "description": "Image of a PET scan, which uses technetium-99m.",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-6c8a7761a539?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZWRpY2FsJTIwc2NhbnxlbnwwfHx8fDE3NjUzMzYzODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical scan"
+    },
+    {
+      "id": "element-ruthenium",
+      "description": "Image of electrical contacts or circuit board.",
+      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWxjdWxhdG9yJTIwYm9hcmR8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "element-rhodium",
+      "description": "Image of a car's catalytic converter.",
+      "imageUrl": "https://images.unsplash.com/photo-1725916631310-4d7cdf815079?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXRhbHl0aWMlMjBjb252ZXJ0ZXJ8ZW58MHx8fHwxNzY0ODA4NjA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "catalytic converter"
+    },
+    {
+      "id": "element-palladium",
+      "description": "Image of a dentist using dental tools.",
+      "imageUrl": "https://images.unsplash.com/photo-1629905686039-3a3a4b732954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZW50aXN0JTIwdG9vbHN8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist tools"
+    },
+    {
+      "id": "element-silver",
+      "description": "Image of silver bars or coins.",
+      "imageUrl": "https://images.unsplash.com/photo-1611068945415-453b6a9831d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWx2ZXIlMjBiYXJzfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver bars"
+    },
+    {
+      "id": "element-cadmium",
+      "description": "Image of old nickel-cadmium batteries.",
+      "imageUrl": "https://images.unsplash.com/photo-1739124794957-4667b8b74894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWNoYXJnZWFibGUlMjBiYXR0ZXJpZXN8ZW58MHx8fHwxNzY0ODA4NjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rechargeable batteries"
+    },
+    {
+      "id": "element-indium",
+      "description": "Image of a modern smartphone with a touchscreen.",
+      "imageUrl": "https://images.unsplash.com/photo-1587271429944-5177575a6109?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydHBob25lJTIwdG91Y2hzY3JlZW58ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone touchscreen"
+    },
+    {
+      "id": "element-tin",
+      "description": "Image of vintage tin cans.",
+      "imageUrl": "https://images.unsplash.com/photo-1579584393959-40375364a065?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0aW4lMjBjYW5zfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "tin cans"
+    },
+    {
+      "id": "element-antimony",
+      "description": "Image of a lead-acid car battery's internal plates.",
+      "imageUrl": "https://images.unsplash.com/photo-1606577924006-27d39b132ae2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXIlMjBiYXR0ZXJ5fGVufDB8fHx8MTc2NDc5MDg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car battery"
+    },
+    {
+      "id": "element-tellurium",
+      "description": "Image of solar panels on a roof.",
+      "imageUrl": "https://images.unsplash.com/photo-1532696614387-849483733355?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2xhciUyMHBhbmVsc3xlbnwwfHx8fDE3NjUzMzYzODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "solar panels"
+    },
+    {
+      "id": "element-iodine",
+      "description": "Image of seaweed, a natural source of iodine.",
+      "imageUrl": "https://images.unsplash.com/photo-1559301136-1cb7f78c8574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZWF3ZWVkfGVufDB8fHx8MTc2NTMzNjM4MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "seaweed kelp"
+    },
+    {
+      "id": "element-xenon",
+      "description": "Image of a modern car headlight with a bright xenon bulb.",
+      "imageUrl": "https://images.unsplash.com/photo-1549399542-7e69c41a0293?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXIlMjBoZWFkbGlnaHR8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "car headlight"
     },
     {
       "id": "element-uranium",
       "description": "Image of a uranium mineral.",
-      "imageUrl": "https://images.unsplash.com/photo-1611331410911-fe13f21a9f8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmFuaXVtJTIwb3JlfGVufDB8fHx8MTc2NDgwMzIwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611331410911-fe13f21a9f8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmFuaXVtJTIwb3JlfGVufDB8fHx8MTc2NDgwMzIwNXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "uranium ore"
     },
     {
       "id": "element-plutonium",
       "description": "Conceptual image of plutonium.",
-      "imageUrl": "https://images.unsplash.com/photo-1565301119279-79e36e2267c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGx1dG9uaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDMyMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565301119279-79e36e2267c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGx1dG9uaXVtJTIwYXRvbXxlbnwwfHx8fDE3NjQ4MDMyMDV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "plutonium atom"
     },
     {
       "id": "experiment-volcano",
       "description": "A classic baking soda and vinegar volcano experiment.",
-      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2llbmNlJTIwZXhwZXJpbWVudHxlbnwwfHx8fDE3NjQ3OTMyMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2llbmNlJTIwZXhwZXJpbWVudHxlbnwwfHx8fDE3NjQ3OTMyMTZ8MA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "science experiment"
     },
     {
       "id": "experiment-crystal",
       "description": "Growing sugar crystals in a glass.",
-      "imageUrl": "https://images.unsplash.com/photo-1758738880333-287af488b5c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdWdhciUyMGNyeXN0YWxzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758738880333-287af488b5c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdWdhciUyMGNyeXN0YWxzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "sugar crystals"
     },
     {
       "id": "nuclear-fission",
       "description": "Diagram representing nuclear fission chain reaction.",
-      "imageUrl": "https://images.unsplash.com/photo-1750700099816-45b70267ea29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bnVjbGVhciUyMGZpc3Npb258ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1750700099816-45b70267ea29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bnVjbGVhciUyMGZpc3Npb258ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "nuclear fission"
     },
     {
       "id": "tesla-coil",
       "description": "A tesla coil discharging electricity.",
-      "imageUrl": "https://images.unsplash.com/photo-1608904063217-4e24362cda27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZXNsYSUyMGNvaWx8ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1608904063217-4e24362cda27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZXNsYSUyMGNvaWx8ZW58MHx8fHwxNzY0ODAyMTU2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "tesla coil"
     },
     {
       "id": "hydrogen-stars",
       "description": "A colorful nebula showing stars forming, representing hydrogen in the universe.",
-      "imageUrl": "https://images.unsplash.com/photo-1531482530454-245c36e02508?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZWJ1bGElMjBzdGFyc3xlbnwwfHx8fDE3NjQ4MDM0NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1531482530454-245c36e02508?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZWJ1bGElMjBzdGFyc3xlbnwwfHx8fDE3NjQ4MDM0NDV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "nebula stars"
     },
     {
       "id": "hydrogen-water",
       "description": "Clean, clear water, representing hydrogen's presence on Earth.",
-      "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1613192643307-ae6aa72a2499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2xlYXIlMjB3YXRlcnxlbnwwfHx8fDE3NjQ3MzkwMTB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "clear water"
     },
     {
       "id": "hydrogen-electrolysis",
       "description": "A lab setup showing the electrolysis of water, with bubbles rising from electrodes.",
-      "imageUrl": "https://images.unsplash.com/photo-1492962827063-e5ea0d8c01f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3YXRlciUyMGVsZWN0cm9seXNpc3xlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1492962827063-e5ea0d8c01f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3YXRlciUyMGVsZWN0cm9seXNpc3xlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "water electrolysis"
     },
     {
       "id": "hydrogen-fuel-cell",
       "description": "A diagram or photo of a hydrogen fuel cell, a clean energy technology.",
-      "imageUrl": "https://images.unsplash.com/photo-1611807527279-f6ac568cd4f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdWVsJTIwY2VsbHxlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611807527279-f6ac568cd4f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdWVsJTIwY2VsbHxlbnwwfHx8fDE3NjQ4MDU0MzN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "fuel cell"
     },
     {
       "id": "hydrogen-rocket",
       "description": "A rocket launching, powered by liquid hydrogen and oxygen.",
-      "imageUrl": "https://images.unsplash.com/photo-1517976487492-5750f3195933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzY0Nzk0MDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517976487492-5750f3195933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzY0Nzk0MDYzfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "rocket launch"
     },
     {
       "id": "hydrogen-methane-reforming",
       "description": "An industrial plant with pipes and towers, representing the steam-methane reforming process.",
-      "imageUrl": "https://images.unsplash.com/photo-1555505019-8c3f1c4aba5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWZpbmVyeXxlbnwwfHx8fDE3NjQ4MDYxODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555505019-8c3f1c4aba5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWZpbmVyeXxlbnwwfHx8fDE3NjQ4MDYxODF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "industrial plant"
     },
     {
       "id": "haber-process",
       "description": "A diagram or representation of the Haber-Bosch process for producing ammonia.",
-      "imageUrl": "https://images.unsplash.com/photo-1581093582415-99881a38a7c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYWJvcmF0b3J5JTIwZGlhZ3JhbXxlbnwwfHx8fDE3NjQ4MDYxODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581093582415-99881a38a7c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYWJvcmF0b3J5JTIwZGlhZ3JhbXxlbnwwfHx8fDE3NjQ4MDYxODF8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "lab diagram"
     }
   ]
