@@ -1,14 +1,15 @@
+
+import { ElementSection } from '@/components/element-section';
+import { Badge } from '@/components/ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { elements } from '@/lib/data';
 import { placeholderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
-import { notFound } from 'next/navigation';
-import Image from 'next/image';
-import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import Link from 'next/link';
-import { ArrowLeft, Atom, FlaskConical, Beaker, Factory, Globe, Binary, BookOpen, Microscope, Recycle, Package } from 'lucide-react';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import type { Metadata } from 'next';
 import { cn } from '@/lib/utils';
+import { ArrowLeft } from 'lucide-react';
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
 
 type Props = {
   params: { symbol: string };
@@ -77,13 +78,6 @@ export default function ElementDetailPage({ params }: Props) {
   const neutrons = typeof element.atomicMass === 'number' ? Math.round(element.atomicMass - element.atomicNumber) : 'N/A';
 
   const elementImage = findImage(element.imageId);
-  const relatedImages = findImages(element.relatedImageIds);
-
-  const imagesBySection = {
-    occurrence: relatedImages.filter(img => img.description.toLowerCase().includes('occur') || img.description.toLowerCase().includes('found') || img.description.toLowerCase().includes('universe') || img.description.toLowerCase().includes('brine') || img.description.toLowerCase().includes('star')),
-    extraction: relatedImages.filter(img => img.description.toLowerCase().includes('extract') || img.description.toLowerCase().includes('process') || img.description.toLowerCase().includes('reforming') || img.description.toLowerCase().includes('electrolysis')),
-    commercialUse: relatedImages.filter(img => img.description.toLowerCase().includes('use') || img.description.toLowerCase().includes('fuel') || img.description.toLowerCase().includes('rocket') || img.description.toLowerCase().includes('battery') || img.description.toLowerCase().includes('vehicle')),
-  }
 
   return (
     <div className="container mx-auto">
@@ -96,7 +90,7 @@ export default function ElementDetailPage({ params }: Props) {
         <Badge variant="secondary" className="capitalize">{element.category.replace('-', ' ')}</Badge>
       </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         <div className="md:col-span-2 space-y-6">
           <Card>
             <CardHeader>
@@ -106,90 +100,14 @@ export default function ElementDetailPage({ params }: Props) {
               <p className="text-lg">{element.summary}</p>
             </CardContent>
           </Card>
-
-          <Tabs defaultValue="details" className="w-full">
-            <TabsList className="grid w-full grid-cols-2 md:grid-cols-4">
-              <TabsTrigger value="details">Details</TabsTrigger>
-              <TabsTrigger value="properties">Properties</TabsTrigger>
-              <TabsTrigger value="reactions">Reactions & Uses</TabsTrigger>
-              <TabsTrigger value="nuclear">Nuclear</TabsTrigger>
-            </TabsList>
-            <TabsContent value="details" className="mt-4 space-y-6">
-               <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><BookOpen /> History</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p>{element.history}</p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Globe /> Occurrence</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <p>{element.occurrence}</p>
-                  {renderImages(imagesBySection.occurrence, 'grid')}
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Recycle /> Extraction</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <p>{element.extraction}</p>
-                  {renderImages(imagesBySection.extraction, 'single')}
-                </CardContent>
-              </Card>
-            </TabsContent>
-             <TabsContent value="properties" className="mt-4">
-               <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Atom /> Atomic Properties</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-2 text-sm">
-                    <li className="flex justify-between"><strong>Atomic Number (Protons):</strong> <span>{protons}</span></li>
-                    <li className="flex justify-between"><strong>Electrons:</strong> <span>{electrons}</span></li>
-                    <li className="flex justify-between"><strong>Neutrons (most common isotope):</strong> <span>{neutrons}</span></li>
-                    <li className="flex justify-between"><strong>Atomic Mass:</strong> <span>{element.atomicMass} u</span></li>
-                    <li className="flex justify-between items-center"><strong>Electron Config:</strong> <code className="text-right">{element.electronConfiguration}</code></li>
-                    <li className="flex justify-between"><strong>Electron Shells:</strong> <span>{element.electronShells.join(', ')}</span></li>
-                     <li className="flex justify-between"><strong>Period / Group:</strong> <span>{element.period} / {element.group}</span></li>
-                  </ul>
-                </CardContent>
-              </Card>
-            </TabsContent>
-            <TabsContent value="reactions" className="mt-4 space-y-6">
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><FlaskConical /> Common Reactions</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <p>{element.reactions}</p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Package /> Commercial Use</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <p>{element.commercialUse}</p>
-                  {renderImages(imagesBySection.commercialUse)}
-                </CardContent>
-              </Card>
-            </TabsContent>
-             <TabsContent value="nuclear" className="mt-4">
-               <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2"><Microscope /> Nuclear Properties</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p>{element.nuclear}</p>
-                </CardContent>
-              </Card>
-            </TabsContent>
-          </Tabs>
+          
+          <ElementSection title="🔬 Discovery" content={element.history} />
+          <ElementSection title="🌍 Occurrence" content={element.occurrence} />
+          <ElementSection title="⚒️ Extraction" content={element.extraction} />
+          <ElementSection title="⚗️ Reactions & Dangers" content={element.reactions} />
+          <ElementSection title="🚀 Commercial Use" content={element.commercialUse} />
+          {element.nuclear && <ElementSection title="⚛️ Nuclear Properties" content={element.nuclear} />}
+          {element.structure && <ElementSection title="🧱 Structure" content={element.structure} />}
 
         </div>
         <div className="space-y-6">
@@ -208,13 +126,17 @@ export default function ElementDetailPage({ params }: Props) {
           )}
           <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2"><Beaker /> Quick Properties</CardTitle>
+              <CardTitle>Quick Properties</CardTitle>
             </CardHeader>
             <CardContent>
               <ul className="space-y-2 text-sm">
                 <li className="flex justify-between"><strong>Atomic Number:</strong> <span>{element.atomicNumber}</span></li>
                 <li className="flex justify-between"><strong>Atomic Mass:</strong> <span>{element.atomicMass} u</span></li>
                 <li className="flex justify-between"><strong>Period / Group:</strong> <span>{element.period} / {element.group}</span></li>
+                <li className="flex justify-between"><strong>Protons:</strong> <span>{protons}</span></li>
+                <li className="flex justify-between"><strong>Electrons:</strong> <span>{electrons}</span></li>
+                <li className="flex justify-between"><strong>Neutrons:</strong> <span>{neutrons}</span></li>
+                 <li className="flex justify-between items-center"><strong>Electron Config:</strong> <code className="text-right">{element.electronConfiguration}</code></li>
                 <li className="flex justify-between items-center"><strong>Category:</strong> <Badge variant="outline" className="capitalize">{element.category.replace('-', ' ')}</Badge></li>
               </ul>
             </CardContent>

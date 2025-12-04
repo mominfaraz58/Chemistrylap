@@ -1,4 +1,5 @@
 
+
 import type { ElementInfo } from './types';
 
 export const elements: ElementInfo[] = [
@@ -68,17 +69,18 @@ export const elements: ElementInfo[] = [
     atomicMass: 9.0122,
     electronConfiguration: '[He] 2s²',
     electronShells: [2, 2],
-    history: 'Discovered by Louis-Nicolas Vauquelin in 1798 as the oxide in beryl. Friedrich Wöhler and Antoine Bussy independently isolated the metal in 1828.',
-    summary: 'Beryllium is a steel-gray, strong, lightweight yet brittle alkaline earth metal. Inhaling beryllium dust or fumes is extremely dangerous and can cause a chronic, life-threatening lung disease called berylliosis.',
+    history: "In 1798, scientist Louis-Nicolas Vauquelin was studying emerald and beryl gemstones. He crushed them, dissolved them in chemicals, and found a new white powder, realizing he had discovered a new element. This new element was named Beryllium.",
+    summary: 'Beryllium is a steel-gray, strong, lightweight yet brittle alkaline earth metal. Inhaling its dust is extremely dangerous.',
     imageId: 'element-beryllium',
     category: 'alkaline-earth-metal',
     period: 2,
     group: 2,
-    occurrence: 'Found in minerals like beryl (which includes precious gemstones like aquamarine and emerald) and bertrandite.',
-    extraction: 'Extracted from its minerals by converting them to beryllium oxide or hydroxide, then to beryllium fluoride or chloride. Finally, the metal is liberated by electrolysis of molten beryllium fluoride or by reducing beryllium fluoride with magnesium metal.',
-    reactions: 'Resistant to oxidation in air at standard conditions due to a thin passivating oxide layer that forms on its surface. This layer protects the metal beneath from further reaction. It does not react with water.',
-    nuclear: 'Used as a reflector or moderator in nuclear reactors because it is very transparent to neutrons, allowing them to pass through without being absorbed. It is also used in some neutron sources when mixed with an alpha emitter like Polonium.',
-    commercialUse: 'Alloyed with copper to make beryllium copper, which is strong, non-magnetic, and non-sparking, making it useful for tools in explosive environments. It is used in aerospace components, electrical contacts, and because it is transparent to X-rays, it is used for the windows of X-ray tubes.'
+    occurrence: 'It is very rare and not found as a pure metal. It is found inside large gemstones and rocks like: ✔ Emerald, ✔ Beryl, and ✔ Bertrandite. It is mostly mined in the 🇺🇸 USA (Utah), 🇧🇷 Brazil, and 🇨🇳 China.',
+    extraction: 'Companies collect beryl or bertrandite rocks from mines. The steps are: 1. Break & crush rocks. 2. Heat the rock powder. 3. Mix with chemicals to create a beryllium liquid. 4. A beryllium powder is separated from the liquid. 5. This powder is heated to form the pure beryllium metal.',
+    reactions: 'It does **not react** with water. It **does react** with strong acids. It forms a protective oxide layer on its surface, so it **does not rust**. Its dust is **very dangerous** if inhaled and can cause a serious lung disease called berylliosis.',
+    nuclear: 'Used as a reflector or moderator in nuclear reactors because it lets neutrons pass through without absorbing them. It is also used in some neutron sources when mixed with an alpha emitter like Polonium.',
+    commercialUse: 'Because beryllium is **super light** and **super strong**, it is used in: ✔ Satellites, ✔ Aircraft, ✔ X-ray machines, ✔ High-tech sensors, and ✔ Nuclear reactors. It is also alloyed with copper to make non-sparking tools for use in explosive environments.',
+    structure: 'Beryllium atoms are arranged in a hexagonal close-packed (HCP) shape. This structure makes the metal very strong, stiff, and lightweight.'
   },
   {
     name: 'Boron',

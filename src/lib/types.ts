@@ -1,3 +1,4 @@
+
 export type ElementInfo = {
   name: string;
   symbol: string;
@@ -17,6 +18,7 @@ export type ElementInfo = {
   reactions: string;
   nuclear: string;
   commercialUse: string;
+  structure?: string;
 };
 
 export type Experiment = {
