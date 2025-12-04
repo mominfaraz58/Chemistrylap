@@ -1758,9 +1758,9 @@ export const elements: ElementInfo[] = [
     period: 7,
     group: 3,
     occurrence: 'Found in low concentrations in soil, rock, and water. It is commercially extracted from uranium-bearing minerals such as uraninite (pitchblende).',
-    extraction: 'Mined from open pits or underground. The ore is crushed and leached with acid or alkali to dissolve the uranium. It is then precipitated, dried, and packaged as "yellowcake". For use in most reactors and weapons, it must be "enriched" to increase the concentration of the U-235 isotope.',
+    extraction: 'Mined from open pits or underground. The ore is crushed and leached with acid or alkali to dissolve the uranium. It is then precipitated, dried, and packaged as "yellowcake". For use in most reactors and weapons, it must be "enriched" to increase the concentration of the U-235 isotope, a difficult process often done using gas centrifuges.',
     reactions: 'Reacts with almost all non-metallic elements. It is pyrophoric in a finely divided state (catches fire spontaneously in air).',
-    nuclear: 'Uranium-235 is fissile, meaning it can sustain a nuclear chain reaction. When a U-235 nucleus absorbs a neutron, it splits into smaller nuclei, releasing a large amount of energy and more neutrons. This is the principle behind both nuclear power reactors and the "gun-type" atomic bomb.',
+    nuclear: 'Uranium-235 is fissile, meaning it can sustain a nuclear chain reaction. When a U-235 nucleus absorbs a neutron, it splits into smaller nuclei, releasing a large amount of energy and more neutrons. This is the principle behind both nuclear power reactors and the "gun-type" atomic bomb design, where one piece of sub-critical U-235 is fired into another to achieve a supercritical mass.',
     commercialUse: 'The primary use is as fuel for nuclear power plants. Depleted uranium (the leftover U-238 after enrichment) is very dense and used for armor plating and armor-piercing projectiles.'
   },
   {
@@ -1796,10 +1796,10 @@ export const elements: ElementInfo[] = [
     period: 7,
     group: 3,
     occurrence: 'Only found in trace amounts naturally. Almost all plutonium is man-made, produced in nuclear reactors.',
-    extraction: 'Created by bombarding Uranium-238 with neutrons in a nuclear reactor. The U-238 becomes U-239, which then beta-decays into Neptunium-239 and subsequently into Plutonium-239. It must be chemically separated from spent nuclear fuel, a process called reprocessing.',
+    extraction: 'Created by bombarding Uranium-238 with neutrons in a nuclear reactor. The U-238 becomes U-239, which then beta-decays into Neptunium-239 and subsequently into Plutonium-239. It must be chemically separated from spent nuclear fuel, a complex and dangerous process called reprocessing.',
     reactions: 'Highly electropositive and chemically reactive. It readily forms an oxide layer in moist air, which can expand and flake off, posing a contamination risk.',
     nuclear: 'Plutonium-239 is fissile and is a key component in modern nuclear weapons. It can be used in an "implosion-type" device, where conventional explosives compress a subcritical sphere of plutonium into a supercritical mass, initiating a chain reaction. It is also used as fuel in some nuclear reactors.',
-    commercialUse: 'Used as a primary fuel in some nuclear reactors and as the fissile component in most modern nuclear weapons. It is also used in radioisotope thermoelectric generators (RTGs) to power spacecraft for deep space missions.'
+    commercialUse: 'Used as a primary fuel in some nuclear reactors and as the fissile component in most modern nuclear weapons. The isotope Pu-238 is used in radioisotope thermoelectric generators (RTGs) to power spacecraft for deep space missions.'
   },
   {
     name: 'Americium',

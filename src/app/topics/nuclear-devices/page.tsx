@@ -74,14 +74,14 @@ export default function NuclearDevicesPage() {
             <CardTitle>Core Components of a Fission Bomb (Conceptual)</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
-            <p className="text-muted-foreground">Conceptually, early fission devices required several key components to achieve an uncontrolled chain reaction:</p>
+            <p className="text-muted-foreground">Conceptually, early fission devices required several key components to achieve an uncontrolled chain reaction. These are the primary metals and elements involved:</p>
             <ul className="list-disc list-inside space-y-2">
-              <li><strong>Fissile Material:</strong> A core of highly enriched uranium (U-235) or plutonium (Pu-239) that is kept in a subcritical configuration.</li>
-              <li><strong>Conventional Explosives:</strong> Used to rapidly assemble a supercritical mass. In a "gun-type" device, one piece of subcritical material is fired into another. In an "implosion-type" device, explosives surround the core and compress it.</li>
-              <li><strong>Neutron Initiator:</strong> A small device at the center that, when compressed, releases a burst of neutrons at the precise moment of maximum compression to reliably start the chain reaction.</li>
-              <li><strong>Tamper/Reflector:</strong> A dense material surrounding the fissile core. It helps to reflect escaping neutrons back into the core, increasing the efficiency of the reaction and holding the core together for a fraction of a second longer to allow more of the material to fission.</li>
+              <li><strong>Fissile Material:</strong> The heart of the device. This is a core of highly enriched uranium (U-235) or plutonium (Pu-239). To prevent a premature reaction, this material is kept in a "subcritical" mass, meaning it cannot sustain a chain reaction on its own. This is the primary element that "reacts".</li>
+              <li><strong>Conventional Explosives:</strong> High-explosive materials (like TNT) are used as a trigger. Their purpose is not to create the nuclear blast, but to rapidly compress the fissile material. In a "gun-type" device, one piece of subcritical material is fired into another. In an "implosion-type" device, explosives surround the core and compress it symmetrically, forcing the atoms closer together.</li>
+              <li><strong>Neutron Initiator:</strong> A small device at the very center of the fissile core, often made of Polonium and Beryllium. When the conventional explosives crush the core, the initiator is compressed, mixing its components and releasing a burst of neutrons. This flood of neutrons reliably starts the chain reaction at the precise moment of maximum density.</li>
+              <li><strong>Tamper/Reflector:</strong> A dense material (often made of Uranium-238 or Tungsten) surrounding the fissile core. It has two jobs: it reflects escaping neutrons back into the core, increasing the efficiency of the chain reaction, and its inertia helps hold the core together for a few extra microseconds, allowing more of the material to fission before it blows itself apart.</li>
             </ul>
-             <p className="font-semibold text-destructive mt-4">Again, this is a simplified scientific overview. The engineering and physics involved are immensely complex and dangerous.</p>
+             <p className="font-semibold text-destructive mt-4">Again, this is a simplified scientific overview. The engineering and physics involved in controlling these reactions are immensely complex and dangerous.</p>
           </CardContent>
         </Card>
     </div>
