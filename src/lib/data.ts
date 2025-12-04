@@ -726,16 +726,16 @@ export const elements: ElementInfo[] = [
     electronConfiguration: '[Kr] 5s²',
     electronShells: [2, 8, 18, 8, 2],
     history: 'Discovered by Adair Crawford in 1790. Isolated by Humphry Davy in 1808.',
-    summary: 'Strontium is an alkaline earth metal, a soft silver-white yellowish metallic element that is highly reactive chemically. The metal turns yellow when exposed to air.',
+    summary: 'Strontium is an alkaline earth metal, a soft silver-white yellowish metallic element that is highly reactive chemically. The metal turns yellow when exposed to air and must be stored under kerosene to prevent oxidation.',
     imageId: 'element-strontium',
     category: 'alkaline-earth-metal',
     period: 5,
     group: 2,
-    occurrence: 'Found in the minerals celestine and strontianite.',
-    extraction: 'Obtained by electrolysis of molten strontium chloride.',
-    reactions: 'Reacts with water and air.',
-    nuclear: 'The radioactive isotope Strontium-90 is a product of nuclear fission and is a hazardous component of nuclear fallout.',
-    commercialUse: 'The brilliant red color of its flame is used in fireworks and flares. Also used in the production of cathode ray tubes (CRTs) for older color televisions.'
+    occurrence: 'Because it is so reactive, strontium is not found as a free element in nature. It is primarily found in the minerals celestite (strontium sulfate, SrSO₄) and strontianite (strontium carbonate, SrCO₃).',
+    extraction: 'The metal is commercially produced by the electrolysis of molten strontium chloride (SrCl₂) mixed with potassium chloride. The strontium chloride is itself prepared by either roasting celestite with coal or by treating it with hydrochloric acid.',
+    reactions: 'Strontium is softer than calcium and even more reactive with water. It reacts with water to produce strontium hydroxide and hydrogen gas, which is flammable. It reacts with both acids and non-metals. Volatile strontium salts impart a brilliant crimson color to flames.',
+    nuclear: 'The radioactive isotope Strontium-90 is a byproduct of nuclear fission in nuclear reactors and atomic bombs. It is dangerous because it can be ingested and substitutes for calcium in bones, where its persistent beta radiation can cause bone cancer and leukemia. Its half-life is about 29 years.',
+    commercialUse: 'The primary use of strontium is for its brilliant red color in fireworks, flares, and other pyrotechnics. Historically, a major use was in the glass for cathode ray tubes (CRTs) in older color televisions to block X-ray emission. It has also been used in some specialty magnets and paints.'
   },
   {
     name: 'Yttrium',
