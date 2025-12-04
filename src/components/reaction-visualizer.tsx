@@ -12,13 +12,14 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { useToast } from '@/hooks/use-toast';
 import { Loader2, Zap, Framer, Code, Bot } from 'lucide-react';
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
 const formSchema = z.object({
   reaction: z.string().min(3, "Please enter a valid chemical reaction.").max(200, "Reaction is too long."),
 });
 
 const VisualizationPlaceholder = ({ icon, title, text }: { icon: React.ReactNode, title: string, text: string }) => (
-  <div className="border-dashed border-2 rounded-lg p-8 flex flex-col items-center justify-center text-center">
+  <div className="border-dashed border-2 rounded-lg p-8 flex flex-col items-center justify-center text-center h-full">
     {icon}
     <h3 className="text-xl font-semibold mt-4">{title}</h3>
     <p className="text-muted-foreground mt-2 text-sm">{text}</p>
@@ -33,7 +34,7 @@ export function ReactionVisualizer() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      reaction: '',
+      reaction: '2H₂ + O₂ → 2H₂O',
     },
   });
 
@@ -61,12 +62,39 @@ export function ReactionVisualizer() {
 
     switch (result.visualizationType) {
       case '3D animation':
-        return <VisualizationPlaceholder icon={<Zap className="h-12 w-12 text-accent" />} title="3D Animation" text={result.reasoning} />;
+        return <VisualizationPlaceholder icon={<Zap className="h-12 w-12 text-accent" />} title="3D Animation Suggested" text={result.reasoning} />;
       case '2D diagram':
+        if (result.diagram) {
+            return (
+                <div>
+                    <Alert>
+                        <Bot className="h-4 w-4" />
+                        <AlertTitle>AI Suggestion: 2D Diagram</AlertTitle>
+                        <AlertDescription>{result.reasoning}</AlertDescription>
+                    </Alert>
+                    <div className="mt-4 border rounded-lg p-4 bg-background" dangerouslySetInnerHTML={{ __html: result.diagram }} />
+                </div>
+            );
+        }
         return <VisualizationPlaceholder icon={<Framer className="h-12 w-12 text-accent" />} title="2D Diagram" text={result.reasoning} />;
       case 'particle simulation':
-        return <VisualizationPlaceholder icon={<Bot className="h-12 w-12 text-accent" />} title="Particle Simulation" text={result.reasoning} />;
+        return <VisualizationPlaceholder icon={<Bot className="h-12 w-12 text-accent" />} title="Particle Simulation Suggested" text={result.reasoning} />;
       case 'textual description':
+        if (result.description) {
+            return (
+                 <div>
+                    <Alert>
+                        <Bot className="h-4 w-4" />
+                        <AlertTitle>AI Suggestion: Textual Description</AlertTitle>
+                        <AlertDescription>{result.reasoning}</AlertDescription>
+                    </Alert>
+                    <div className="mt-4 border rounded-lg p-4 bg-background">
+                      <p className="text-sm">{result.description}</p>
+                    </div>
+                </div>
+            )
+        }
+        return <VisualizationPlaceholder icon={<Code className="h-12 w-12 text-accent" />} title="Textual Description" text={result.reasoning} />;
       default:
         return <VisualizationPlaceholder icon={<Code className="h-12 w-12 text-accent" />} title="Textual Description" text={result.reasoning} />;
     }
@@ -77,7 +105,7 @@ export function ReactionVisualizer() {
       <Card>
         <CardHeader>
           <CardTitle>Reaction Visualizer</CardTitle>
-          <CardDescription>Enter a chemical reaction (e.g., "2H₂ + O₂ → 2H₂O") and our AI will suggest the best way to visualize it.</CardDescription>
+          <CardDescription>Enter a chemical reaction (e.g., "2H₂ + O₂ → 2H₂O") and our AI will suggest and generate a visualization for it.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>
@@ -115,6 +143,7 @@ export function ReactionVisualizer() {
           ) : (
             <div className="text-center text-muted-foreground">
               <p>Your visualization will appear here.</p>
+              <p className="text-xs">Try an example like "CH₄ + 2O₂ → CO₂ + 2H₂O"</p>
             </div>
           )}
         </CardContent>
