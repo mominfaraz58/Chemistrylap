@@ -81,13 +81,13 @@
     {
       "id": "beryllium-connectors",
       "description": "Close-up of high-performance electrical connectors, which can be made from copper-beryllium alloys.",
-      "imageUrl": "https://images.unsplash.com/photo-1543288984-699d79914f68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbGVjdHJpY2FsJTIwY29ubmVjdG9yc3xlbnwwfHx8fDE3NjUzNDYwOTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1543288984-699d79914f68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbGVjdHJpY2FsJTIwY29ubmVjdG9yc3xlbnwwfHx8fDE3NjUzNDYwOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "electrical connectors"
     },
     {
       "id": "beryllium-reactor",
       "description": "The interior of a nuclear reactor, where beryllium can be used as a neutron reflector.",
-      "imageUrl": "https://images.unsplash.com/photo-1617393452473-195c478a58a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudWNsZWFyJTIwcmVhY3RvciUyMGNvcmV8ZW58MHx8fHwxNzY1MzQ2MDk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1617393452473-195c478a58a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudWNsZWFyJTIwcmVhY3RvciUyMGNvcmV8ZW58MHx8fHwxNzY1MzQ2MDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "nuclear reactor"
     },
     {
@@ -105,25 +105,25 @@
     {
       "id": "element-nitrogen",
       "description": "Image of liquid nitrogen creating fog.",
-      "imageUrl": "https://images.unsplash.com/photo-1712512343683-fbed95c89927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXF1aWQlMjBuaXRyb2dlbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1712512343683-fbed95c89927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaXF1aWQlMjBuaXRyb2dlbnxlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "liquid nitrogen"
     },
     {
       "id": "element-oxygen",
       "description": "Image representing oxygen, like bubbles in water.",
-      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1645438735859-98c6830573ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxveHlnZW4lMjBidWJibGVzfGVufDB8fHx8MTc2NDgwMjE1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "oxygen bubbles"
     },
     {
       "id": "element-fluorine",
       "description": "Image of toothpaste, which contains fluoride.",
-      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605615923013-f26c14fe7155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b290aHBhc3RlJTIwYnJ1c2h8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "toothpaste brush"
     },
     {
       "id": "element-neon",
       "description": "Image of a colorful neon sign.",
-      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604706924699-108850a7df9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZW9uJTIwc2lnbnxlbnwwfHx8fDE3NjQ3NDQ4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "neon sign"
     },
     {
@@ -141,13 +141,13 @@
     {
       "id": "sodium-water-reaction",
       "description": "A piece of sodium metal reacting vigorously with water, producing heat and flammable hydrogen gas.",
-      "imageUrl": "https://images.unsplash.com/photo-1732638345992-5011e43adbf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2RpdW0lMjByZWFjdGlvbnxlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1732638345992-5011e43adbf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2RpdW0lMjByZWFjdGlvbnxlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sodium reaction"
     },
     {
       "id": "sodium-streetlights",
       "description": "High-pressure sodium vapor streetlights glowing with their characteristic yellow light.",
-      "imageUrl": "https://images.unsplash.com/photo-1719036723449-37680727c0e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29kaXVtJTIwc3RyZWV0bGlnaHR8ZW58MHx8fHwxNzY0ODI0NjQ0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1719036723449-37680727c0e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29kaXVtJTIwc3RyZWV0bGlnaHR8ZW58MHx8fHwxNzY0ODI0NjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sodium streetlight"
     },
     {
@@ -159,13 +159,13 @@
     {
       "id": "sodium-hydroxide",
       "description": "Flakes of sodium hydroxide (caustic soda), a key industrial chemical made from the same process as sodium.",
-      "imageUrl": "https://images.unsplash.com/photo-1618513965492-badaf6cbdfed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2RpdW0lMjBoeWRyb3hpZGV8ZW58MHx8fHwxNzY0ODI0NjQ1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1618513965492-badaf6cbdfed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2RpdW0lMjBoeWRyb3hpZGV8ZW58MHx8fHwxNzY0ODI0NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sodium hydroxide"
     },
     {
       "id": "element-magnesium",
       "description": "Image of a magnesium fire starter sparking.",
-      "imageUrl": "https://images.unsplash.com/photo-1626783296839-7d5a7793d777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWduZXNpdW0lMjBzcGFya3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1626783296839-7d5a7793d777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWduZXNpdW0lMjBzcGFya3xlbnwwfHx8fDE3NjQ4MDU4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "magnesium spark"
     },
     {
@@ -201,7 +201,7 @@
     {
       "id": "chlorine-gas",
       "description": "A flask containing pale yellow-green chlorine gas.",
-      "imageUrl": "https://images.unsplash.com/photo-1597159059345-30248a18b087?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGxvcmluZSUyMGdhc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1597159059345-30248a18b087?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGxvcmluZSUyMGdhc3xlbnwwfHx8fDE3NjQ4MjQ2NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "chlorine gas"
     },
     {
@@ -243,19 +243,19 @@
     {
       "id": "element-calcium",
       "description": "Image of a calcium-based mineral or structure.",
-      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653032949205-dde962be0e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjaXVtJTIwbWluZXJhbHxlbnwwfHx8fDE3NjQ4MDIxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "calcium mineral"
     },
     {
       "id": "element-scandium",
       "description": "Image of a high-performance bicycle frame.",
-      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758467614434-48c8b31f0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaWN5Y2xlJTIwZnJhbWV8ZW58MHx8fHwxNzY0ODA1ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bicycle frame"
     },
     {
       "id": "element-titanium",
       "description": "Image of a jet engine, which uses titanium alloys.",
-      "imageUrl": "https://images.unsplash.com/photo-1653937269765-1d848aad3cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amV0JTIwZW5naW5lfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653937269765-1d848aad3cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amV0JTIwZW5naW5lfGVufDB8fHx8MTc2NDgwNTg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jet engine"
     },
     {
@@ -353,6 +353,36 @@
       "description": "Image of red fireworks, colored by strontium.",
       "imageUrl": "https://images.unsplash.com/photo-1533294264383-a48922575510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBmaXJld29ya3N8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "red fireworks"
+    },
+    {
+      "id": "strontium-fireworks",
+      "description": "Bright red fireworks exploding in the night sky, colored by strontium salts.",
+      "imageUrl": "https://images.unsplash.com/photo-1533294264383-a48922575510?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWQlMjBmaXJld29ya3N8ZW58MHx8fHwxNzY1MzM2MzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red fireworks"
+    },
+    {
+      "id": "celestite-mineral",
+      "description": "Celestite (or Celestine) is a mineral consisting of strontium sulfate, and is a primary source of strontium.",
+      "imageUrl": "https://images.unsplash.com/photo-1508213645398-a2b1bdf6389f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjZWxlc3RpdGUlMjBtaW5lcmFsfGVufDB8fHx8MTc2NTM3NjY2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "celestite mineral"
+    },
+    {
+      "id": "strontium-tv",
+      "description": "An old CRT television. Strontium was used in the glass to block X-ray emissions.",
+      "imageUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f8264a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXRybyUyMHRlbGV2aXNpb258ZW58MHx8fHwxNzY1Mzc2NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retro television"
+    },
+    {
+      "id": "strontium-bone",
+      "description": "An X-ray of a human skeleton, illustrating how radioactive Strontium-90 can replace calcium in bones.",
+      "imageUrl": "https://images.unsplash.com/photo-1530497610245-0265c263c2b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWclMjB4cmF5fGVufDB8fHx8MTc2NTM3NjY2NHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "leg xray"
+    },
+    {
+      "id": "strontium-flare",
+      "description": "A bright red emergency flare, which uses strontium to produce its intense color.",
+      "imageUrl": "https://images.unsplash.com/photo-1574483329707-1636c4780213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWQlMjBlbWVyZ2VuY3klMjBmbGFyZXxlbnwwfHx8fDE3NjUzNzY2NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red flare"
     },
     {
       "id": "element-yttrium",

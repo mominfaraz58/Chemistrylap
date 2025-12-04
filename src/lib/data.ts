@@ -734,6 +734,7 @@ export const elements: ElementInfo[] = [
     history: 'Discovered by Adair Crawford in 1790. Isolated by Humphry Davy in 1808.',
     summary: 'Strontium is an alkaline earth metal, a soft silver-white yellowish metallic element that is highly reactive chemically. The metal turns yellow when exposed to air and must be stored under kerosene to prevent oxidation.',
     imageId: 'element-strontium',
+    relatedImageIds: ['strontium-fireworks', 'celestite-mineral', 'strontium-tv', 'strontium-bone', 'strontium-flare'],
     category: 'alkaline-earth-metal',
     period: 5,
     group: 2,
