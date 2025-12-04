@@ -40,19 +40,23 @@ export default function ElementDetailPage({ params }: Props) {
   const neutrons = typeof element.atomicMass === 'number' ? Math.round(element.atomicMass - element.atomicNumber) : 'N/A';
 
   const elementImage = placeholderImages.find((img) => img.id === element.imageId);
-  // Hydrogen Images
-  const hydrogenStarsImage = placeholderImages.find((img) => img.id === 'hydrogen-stars');
-  const hydrogenWaterImage = placeholderImages.find((img) => img.id === 'hydrogen-water');
-  const hydrogenElectrolysisImage = placeholderImages.find((img) => img.id === 'hydrogen-electrolysis');
-  const hydrogenFuelCellImage = placeholderImages.find((img) => img.id === 'hydrogen-fuel-cell');
-  const hydrogenRocketImage = placeholderImages.find((img) => img.id === 'hydrogen-rocket');
-  const hydrogenMethaneReformingImage = placeholderImages.find((img) => img.id === 'hydrogen-methane-reforming');
-  const haberProcessImage = placeholderImages.find((img) => img.id === 'haber-process');
+  
+  // Specific images for elements that have them
+  const hydrogenImages = {
+    stars: placeholderImages.find((img) => img.id === 'hydrogen-stars'),
+    water: placeholderImages.find((img) => img.id === 'hydrogen-water'),
+    electrolysis: placeholderImages.find((img) => img.id === 'hydrogen-electrolysis'),
+    fuelCell: placeholderImages.find((img) => img.id === 'hydrogen-fuel-cell'),
+    rocket: placeholderImages.find((img) => img.id === 'hydrogen-rocket'),
+    methaneReforming: placeholderImages.find((img) => img.id === 'hydrogen-methane-reforming'),
+    haberProcess: placeholderImages.find((img) => img.id === 'haber-process'),
+  }
 
-  // Lithium Images
-  const lithiumBatteryImage = placeholderImages.find((img) => img.id === 'element-lithium');
-  const lithiumBrinePoolImage = placeholderImages.find((img) => img.id === 'lithium-brine-pool');
-  const lithiumEVImage = placeholderImages.find((img) => img.id === 'lithium-ev');
+  const lithiumImages = {
+     battery: placeholderImages.find((img) => img.id === 'element-lithium'),
+     brinePool: placeholderImages.find((img) => img.id === 'lithium-brine-pool'),
+     ev: placeholderImages.find((img) => img.id === 'lithium-ev'),
+  }
 
 
   return (
@@ -78,7 +82,7 @@ export default function ElementDetailPage({ params }: Props) {
           </Card>
 
           <Tabs defaultValue="details" className="w-full">
-            <TabsList>
+            <TabsList className="grid w-full grid-cols-2 md:grid-cols-4">
               <TabsTrigger value="details">Details</TabsTrigger>
               <TabsTrigger value="properties">Properties</TabsTrigger>
               <TabsTrigger value="reactions">Reactions & Uses</TabsTrigger>
@@ -103,24 +107,24 @@ export default function ElementDetailPage({ params }: Props) {
                      <div className="space-y-4">
                       <p>As the most abundant element, Hydrogen is the main fuel for stars, including our Sun, through nuclear fusion. Giant clouds of hydrogen gas are stellar nurseries where new stars are born.</p>
                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                        {hydrogenStarsImage && (
+                        {hydrogenImages.stars && (
                           <div>
-                             <Image src={hydrogenStarsImage.imageUrl} alt={hydrogenStarsImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenStarsImage.imageHint} />
+                             <Image src={hydrogenImages.stars.imageUrl} alt={hydrogenImages.stars.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenImages.stars.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">Vast nebulas are rich in Hydrogen, the birthplace of stars.</p>
                           </div>
                         )}
-                         {hydrogenWaterImage && (
+                         {hydrogenImages.water && (
                           <div>
-                            <Image src={hydrogenWaterImage.imageUrl} alt={hydrogenWaterImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenWaterImage.imageHint} />
+                            <Image src={hydrogenImages.water.imageUrl} alt={hydrogenImages.water.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenImages.water.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">On Earth, Hydrogen isn't found as a gas in the atmosphere. Instead, it's locked up in trillions of tons of water (H₂O).</p>
                           </div>
                          )}
                       </div>
                     </div>
                   )}
-                  {element.symbol === 'Li' && lithiumBrinePoolImage && (
+                  {element.symbol === 'Li' && lithiumImages.brinePool && (
                     <div className="mt-4">
-                      <Image src={lithiumBrinePoolImage.imageUrl} alt={lithiumBrinePoolImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={lithiumBrinePoolImage.imageHint} />
+                      <Image src={lithiumImages.brinePool.imageUrl} alt={lithiumImages.brinePool.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={lithiumImages.brinePool.imageHint} />
                       <p className="text-xs text-center text-muted-foreground mt-1">Vast evaporation ponds in South America concentrate lithium from underground brine.</p>
                     </div>
                   )}
@@ -135,17 +139,17 @@ export default function ElementDetailPage({ params }: Props) {
                    {element.symbol === 'H' && (
                      <div className="space-y-4">
                         <p>The most common industrial method is <strong>steam-methane reforming</strong>, where natural gas (methane, CH₄) reacts with high-temperature steam to produce hydrogen, carbon monoxide, and carbon dioxide.</p>
-                         {hydrogenMethaneReformingImage && (
+                         {hydrogenImages.methaneReforming && (
                               <div className="mt-4">
-                                <Image src={hydrogenMethaneReformingImage.imageUrl} alt={hydrogenMethaneReformingImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenMethaneReformingImage.imageHint} />
-                                <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenMethaneReformingImage.description}</p>
+                                <Image src={hydrogenImages.methaneReforming.imageUrl} alt={hydrogenImages.methaneReforming.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenImages.methaneReforming.imageHint} />
+                                <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenImages.methaneReforming.description}</p>
                               </div>
                           )}
                         <p>A cleaner but more energy-intensive method is <strong>electrolysis</strong>, where electricity is used to split water into its constituent elements: hydrogen and oxygen. This is a key technology for "green hydrogen" if the electricity comes from renewable sources.</p>
-                        {hydrogenElectrolysisImage && (
+                        {hydrogenImages.electrolysis && (
                               <div className="mt-4">
-                                <Image src={hydrogenElectrolysisImage.imageUrl} alt={hydrogenElectrolysisImage.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenElectrolysisImage.imageHint} />
-                                 <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenElectrolysisImage.description}</p>
+                                <Image src={hydrogenImages.electrolysis.imageUrl} alt={hydrogenImages.electrolysis.description} width={600} height={400} className="rounded-lg object-cover w-full" data-ai-hint={hydrogenImages.electrolysis.imageHint} />
+                                 <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenImages.electrolysis.description}</p>
                               </div>
                           )}
                     </div>
@@ -194,22 +198,22 @@ export default function ElementDetailPage({ params }: Props) {
                    {element.symbol === 'H' && (
                      <div className="space-y-4">
                       <p>A primary use of hydrogen is in the <strong>Haber-Bosch process</strong>, where it's combined with nitrogen under high pressure and temperature to produce ammonia (NH₃). Ammonia is critical for making agricultural fertilizers.</p>
-                      {haberProcessImage && (
+                      {hydrogenImages.haberProcess && (
                         <div>
-                           <Image src={haberProcessImage.imageUrl} alt={haberProcessImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={haberProcessImage.imageHint} />
-                           <p className="text-xs text-center text-muted-foreground mt-1">{haberProcessImage.description}</p>
+                           <Image src={hydrogenImages.haberProcess.imageUrl} alt={hydrogenImages.haberProcess.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenImages.haberProcess.imageHint} />
+                           <p className="text-xs text-center text-muted-foreground mt-1">{hydrogenImages.haberProcess.description}</p>
                         </div>
                       )}
                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                        {hydrogenFuelCellImage && (
+                        {hydrogenImages.fuelCell && (
                           <div>
-                             <Image src={hydrogenFuelCellImage.imageUrl} alt={hydrogenFuelCellImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenFuelCellImage.imageHint} />
+                             <Image src={hydrogenImages.fuelCell.imageUrl} alt={hydrogenImages.fuelCell.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenImages.fuelCell.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">Hydrogen fuel cells combine hydrogen and oxygen to produce electricity, with water as the only byproduct.</p>
                           </div>
                         )}
-                         {hydrogenRocketImage && (
+                         {hydrogenImages.rocket && (
                           <div>
-                            <Image src={hydrogenRocketImage.imageUrl} alt={hydrogenRocketImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenRocketImage.imageHint} />
+                            <Image src={hydrogenImages.rocket.imageUrl} alt={hydrogenImages.rocket.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={hydrogenImages.rocket.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">Liquid hydrogen is a powerful rocket fuel, reacting with oxygen to provide immense thrust.</p>
                           </div>
                          )}
@@ -218,15 +222,15 @@ export default function ElementDetailPage({ params }: Props) {
                   )}
                   {element.symbol === 'Li' && (
                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                        {lithiumBatteryImage && (
+                        {lithiumImages.battery && (
                           <div>
-                             <Image src={lithiumBatteryImage.imageUrl} alt={lithiumBatteryImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumBatteryImage.imageHint} />
+                             <Image src={lithiumImages.battery.imageUrl} alt={lithiumImages.battery.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumImages.battery.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">Lithium is essential for modern rechargeable batteries that power everything from phones to laptops.</p>
                           </div>
                         )}
-                         {lithiumEVImage && (
+                         {lithiumImages.ev && (
                           <div>
-                            <Image src={lithiumEVImage.imageUrl} alt={lithiumEVImage.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumEVImage.imageHint} />
+                            <Image src={lithiumImages.ev.imageUrl} alt={lithiumImages.ev.description} width={600} height={400} className="rounded-lg object-cover" data-ai-hint={lithiumImages.ev.imageHint} />
                              <p className="text-xs text-center text-muted-foreground mt-1">The electric vehicle revolution is heavily dependent on large lithium-ion battery packs.</p>
                           </div>
                          )}
